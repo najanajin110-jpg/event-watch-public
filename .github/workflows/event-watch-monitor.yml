@@ -31,5 +31,8 @@ jobs:
           git add data/feed_discoveries.json
           if ! git diff --cached --quiet; then
             git commit -m "Update public RSS discovery index"
+            # Integrate commits that landed after checkout before pushing.
+            git fetch origin main
+            git rebase origin/main
             git push
           fi
