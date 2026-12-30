@@ -71,7 +71,19 @@ def main():
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"items": []}
     records = {x["id"]: x for x in old.get("items", []) if isinstance(x, dict) and x.get("id")}
     run_at, errors = now(), []
-    feeds = config.get("feeds", [])
+    feeds = list(config.get("feeds", []))
+    platform_config_path = ROOT / "monitor" / "platform_feeds.json"
+    platform_config = json.loads(platform_config_path.read_text(encoding="utf-8")) if platform_config_path.exists() else {"feeds": []}
+    allowed_platforms = {"telegram", "instagram", "tiktok", "eitaa", "rubika"}
+    platform_feed_counts = {platform: 0 for platform in allowed_platforms}
+    for entry in platform_config.get("feeds", []):
+        if not isinstance(entry, dict):
+            continue
+        platform_id = str(entry.get("platform_id", "")).strip().lower()
+        if platform_id not in allowed_platforms:
+            errors.append({"source": "platform_feeds", "error": "Unknown platform_id"})
+            continue
+        feeds.append({**entry, "platform_id": platform_id})
     for feed in feeds:
         name, url = str(feed.get("name", "")).strip(), str(feed.get("url", "")).strip()
         if not name or not url.startswith("https://"):
@@ -102,14 +114,19 @@ def main():
                         "source_url": link,
                         "source_published_at": parse_date(child_text(node, {"pubdate", "published", "updated", "date"})),
                         "first_seen_at": run_at,
-                        "topic": broad_topic(title)
+                        "topic": broad_topic(title),
+                        **({"platform_id": feed["platform_id"]} if feed.get("platform_id") in allowed_platforms else {})
                     }
         except Exception as exc:
             errors.append({"source": name, "error": str(exc)[:200]})
+        else:
+            if feed.get("platform_id") in allowed_platforms:
+                platform_feed_counts[feed["platform_id"]] += 1
     result = {
         "generated_at": run_at,
         "monitor_status": "active" if feeds else "waiting_for_feed_configuration",
         "feed_count": len(feeds),
+        "platform_feed_counts": platform_feed_counts,
         "notice": "Only public-feed source name, item URL, publisher-provided date, first-seen time and broad editorial topic are stored. No private groups, user identities, call-to-action extraction, exact gathering time/place, routes, coordinates, live positions or operational details are collected.",
         "items": sorted(records.values(), key=lambda x: x.get("first_seen_at", ""), reverse=True),
         "errors": errors
