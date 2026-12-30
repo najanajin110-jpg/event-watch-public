@@ -1,0 +1,30 @@
+{
+  "description": "Only owner-approved public RSS/Atom feeds. Add a real HTTPS feed URL only when its publisher explicitly makes it public and its terms permit automated retrieval. No account login, scraping, private groups, user profiles, or message APIs.",
+  "feeds": [
+    {
+      "platform_id": "telegram",
+      "name": "Telegram public publisher feed [fill in]",
+      "url": "https://[fill-in-with-real-public-feed-url]"
+    },
+    {
+      "platform_id": "instagram",
+      "name": "Instagram public publisher feed [fill in]",
+      "url": "https://[fill-in-with-real-public-feed-url]"
+    },
+    {
+      "platform_id": "tiktok",
+      "name": "TikTok public publisher feed [fill in]",
+      "url": "https://[fill-in-with-real-public-feed-url]"
+    },
+    {
+      "platform_id": "eitaa",
+      "name": "Eitaa public publisher feed [fill in]",
+      "url": "https://[fill-in-with-real-public-feed-url]"
+    },
+    {
+      "platform_id": "rubika",
+      "name": "Rubika public publisher feed [fill in]",
+      "url": "https://[fill-in-with-real-public-feed-url]"
+    }
+  ]
+}
