@@ -1,8 +1,1759 @@
 {
-  "generated_at": null,
-  "monitor_status": "waiting_for_first_run",
-  "feed_count": 0,
-  "notice": "فقط فراداده و پیوند منبع؛ بدون جزئیات مکانی یا عملیاتی.",
-  "items": [],
+  "generated_at": "2026-12-30T19:10:42+00:00",
+  "monitor_status": "active",
+  "feed_count": 6,
+  "notice": "Only publisher name, article URL, publisher-provided publication date and first-seen timestamp are stored. No people, precise locations, gathering details or operational information are collected.",
+  "items": [
+    {
+      "id": "ff0d720f2f14f121d59b87c404c38127f9276755b25e52abe2062e698358afdd",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364119/%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%A7%D9%86-%D9%82%D9%84%D8%A8%DB%8C-%D8%B4%D9%88%D8%B4%D8%AA%D8%B1-%D8%A8%D9%87-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C-%D8%AF%D8%B1%D9%85%D8%A7%D9%86-%D8%AA%D8%B3%D9%87%DB%8C%D9%84-%D8%B4%D8%AF",
+      "source_published_at": "2026-12-30T19:09:29+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "a3c89fed5dca9ea244ef812931be747d840f99919dc76f91479f7ede286fb33e",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364122/%D8%A8%D8%B5%DB%8C%D8%B1%D8%AA-%D9%85%D8%B1%D8%AF%D9%85-%D8%AA%D9%88%D8%B7%D8%A6%D9%87-%D9%87%D8%A7%DB%8C-%D8%AF%D8%B4%D9%85%D9%86%D8%A7%D9%86-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%B1%D8%A7-%D9%86%D8%A7%DA%A9%D8%A7%D9%85-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA",
+      "source_published_at": "2026-12-30T19:07:09+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "6814c0b90940a4628c9979ba1d4b3dddeb3fcbf8a6300a4e3bc028f8a807025a",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364134/%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%85%DB%8C%D8%A7%D9%86-%D8%B1%D8%B4%D8%AA%D9%87-%D9%87%D8%A7%DB%8C-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D8%AF%D8%B1-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D9%88-%D8%AA%D9%88%D8%AC%D9%87-%D8%AA%D8%B9%D8%A7%D8%AF%D9%84",
+      "source_published_at": "2026-12-30T19:04:33+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "d304f2089f83654ef316cd93265f2aa9638c92399f6b4e168b3629715d4c11c0",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364105/%D9%85%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%82%D8%AF%D9%85%D8%A7%D8%AA-%D8%B3%D8%A7%D8%AE%D8%AA-%D8%A7%D8%B3%DA%A9%D9%84%D9%87-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%A8%D9%86%D8%AF%D8%B1%D8%AA%D8%B1%DA%A9%D9%85%D9%86-%D9%81%D8%B1%D8%A7%D9%87%D9%85",
+      "source_published_at": "2026-12-30T19:04:11+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "c187df7384839dcea8118dc8d776a989c2d4ad17b6445908c45390e9747324ef",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364138/%D8%B3%D8%B1%D9%84%D8%B4%DA%A9%D8%B1-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%DB%8C-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%85-%D8%A7%D8%B2-%D9%82%D8%A7%D8%AA%D9%84%D8%A7%D9%86-%D8%A7%D9%85%D8%A7%D9%85-%D8%B4%D9%87%DB%8C%D8%AF-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D9%82%D8%B7%D8%B9%DB%8C-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": "2026-12-30T19:04:06+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "59183deaf0c2543fb932dd7d469363a2de6add300228bde061c120faf2564eae",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364124/%D9%85%D8%AA%DA%A9%DB%8C-%D8%AA%D9%84%D8%A7%D8%B4-%D8%AF%D8%B4%D9%85%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%B6%D8%B9%DB%8C%D9%81-%D9%BE%DB%8C%D9%88%D9%86%D8%AF-%D8%A7%D9%85%D8%AA-%D8%A8%D8%A7-%D9%88%D9%84%D8%A7%DB%8C%D8%AA-%D8%A8%DB%8C-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D9%85%D8%A7%D9%86%D8%AF%D9%87",
+      "source_published_at": "2026-12-30T19:03:40+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "dea5de137c56f00bb0317c59091a8e6675057b5c99c43696187ff39bea8da89f",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364073/%D9%86%D8%A8%D8%B6-%D8%AE%D8%A8%D8%B1-%D8%A8%D8%A7-%D8%A7%DB%8C%D8%B1%D9%86%D8%A7-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D8%A7%D9%85%D8%AF%D8%A7%D8%AF-%D8%A2%D8%AA%D8%B4-%D9%86%D8%B4%D8%A7%D9%86%DB%8C-%D8%A8%D9%87-%DB%B2%DB%B9%DB%B2-%D8%B4%D9%87%D8%B1%D9%88%D9%86%D8%AF-%D8%AA%D8%A7-%D9%85%D8%B3%D8%AF%D9%88%D8%AF%DA%A9%D8%B1%D8%AF%D9%86",
+      "source_published_at": "2026-12-30T19:02:03+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "2d844f48f0a613adf9f0ffb6db91b935524451f24d49bcc68b3e78161ac57131",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364077/%D8%A7%D9%85%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D9%87-%D8%A7%D9%87%D9%84-%D8%B3%D9%86%D8%AA-%DA%A9%D8%B1%D9%85%D8%A7%D9%86%D8%B4%D8%A7%D9%87-%D8%AE%D8%A7%D9%86%D9%88%D8%A7%D8%AF%D9%87-%D9%87%D8%A7-%D8%A8%D9%87-%D8%AA%D8%B1%D9%88%DB%8C%D8%AC-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%D9%86%D9%85%D8%A7%D8%B2-%DA%A9%D9%85%DA%A9",
+      "source_published_at": "2026-12-30T19:01:54+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "3c991a51361099f14c6ff44448d0d36824b994275b20559a420eaafc29a9ea75",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364132/%D8%A8%D9%87%D8%B1%D9%88%D8%B2-%D8%A2%D8%B0%D8%B1-%D8%BA%D9%85-%D9%85%DB%8C%D9%86%D8%A7%D8%A8-%D8%B1%D8%A7-%D8%A8%D9%87-%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D9%88-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D9%85%DB%8C-%DA%A9%D9%86%DB%8C%D9%85",
+      "source_published_at": "2026-12-30T19:00:22+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "60f84f6c771c48f64fe545c863526ac734850f6c9af83ae643863f2e5c0616fe",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86363924/%D9%85%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B1%D8%AF%D8%A8%DB%8C%D9%84-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D9%85%D8%B3-%D8%A7%D8%B2-%D9%85%D8%B9%D8%AF%D9%86-%D9%85%D8%B4%DA%AF%DB%8C%D9%86-%D8%B4%D9%87%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4",
+      "source_published_at": "2026-12-30T19:00:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "487d8bce49188767d33cb160a920d2b78382960ea066d010dfae8c8e4067f28c",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364133/%D8%AB%D8%A8%D8%AA-%D9%87%D9%88%D8%B1%D8%A7%D9%84%D8%B9%D8%B8%DB%8C%D9%85-%D8%A8%D9%87-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%AF%DB%8C%D9%BE%D9%84%D9%85%D8%A7%D8%B3%DB%8C-%D9%85%D8%AD%DB%8C%D8%B7-%D8%B2%DB%8C%D8%B3%D8%AA-%DA%A9%D9%85%DA%A9-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF",
+      "source_published_at": "2026-12-30T18:58:37+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "4fb68c3c407ea2ddc33b3e707719de6e1fa702a92cbec6f23e6fc6ba40df21f7",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86363712/%D8%A7%D9%85%D8%A7%D9%85-%D8%AC%D9%85%D8%B9%D9%87-%D8%A2%D8%B3%D8%AA%D8%A7%D8%B1%D8%A7-%DB%8C%D9%88%D9%85-%D8%A7%D9%84%D9%84%D9%87-%D9%86%D9%87%D9%85-%D8%AF%DB%8C-%D8%A7%D8%B2-%D8%A7%DB%8C%D8%A7%D9%85-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+      "source_published_at": "2026-12-30T18:56:51+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "164c9a7e6a39d190f17e1d5c57655b4464eefb9cf62bfb99f8b9ff0ea9843f85",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364114/%D8%A7%DB%8C%D8%AC%D8%A7%D8%AF-%D9%81%D8%B1%D9%87%D9%86%DA%AF%D8%B3%D8%AA%D8%A7%D9%86-%D8%B2%D8%A8%D8%A7%D9%86-%D8%B3%D9%85%D9%86%D8%A7%D9%86%DB%8C-%D8%A8%D9%87-%D9%BE%D8%A7%D8%B3%D8%AF%D8%A7%D8%B4%D8%AA-%D8%A7%D8%B5%D8%A7%D9%84%D8%AA-%D9%88-%D9%87%D9%88%DB%8C%D8%AA-%D8%A7%DB%8C%D9%86-%D9%85%DB%8C%D8%B1%D8%A7%D8%AB",
+      "source_published_at": "2026-12-30T18:56:38+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "8c9e9bb78a557ee01736708a8ab932221b414d4cd9e254089fcd8601a343ae60",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364123/%DA%AF%D8%B1%D8%AF%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D8%B4%D8%A7%D9%87-%D9%88%D9%84%D8%A7%DB%8C%D8%AA-%D9%88-%D8%A2%D9%82%D8%A7%DA%AF%D9%84-%D8%A8%D9%88%DB%8C%DB%8C%D9%86-%D9%85%DB%8C%D8%A7%D9%86%D8%AF%D8%B4%D8%AA-%D8%A8%D8%B1%D9%81%DB%8C-%D9%88-%D9%84%D8%BA%D8%B2%D9%86%D8%AF%D9%87-%D9%87%D8%B3%D8%AA%D9%86%D8%AF",
+      "source_published_at": "2026-12-30T18:56:09+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "c0915557eaf53534509cb0752000e38bcf75a9cfa617f372509b5515af70d9b8",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364113/%D9%85%D8%B9%D8%B5%D9%88%D9%85%DB%8C-%D8%AC%D8%A7%DB%8C%DA%AF%D8%B2%DB%8C%D9%86-%DB%8C%D8%B2%D8%AF%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%84%DB%8C%DA%AF-%D9%87%D9%86%D8%AF-%D8%B4%D8%AF",
+      "source_published_at": "2026-12-30T18:56:04+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "9d0e991b68359a43ae6973ba0bf51a3a610dfac202d4d8afc560783b951c8ea6",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364068/%D8%B7%D9%84%D8%A7%D9%82-%D8%AF%D8%B1-%DA%A9%D9%88%D9%87%D8%AF%D8%B4%D8%AA-%DB%B1%DB%B8-%D8%AF%D8%B1%D8%B5%D8%AF-%DA%A9%D8%A7%D9%87%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA",
+      "source_published_at": "2026-12-30T18:50:23+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "93bcba110fbc008191ed47aef0e5148305f5144451639236fe8db276ab7630b1",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86363956/%D8%B1%D8%A6%DB%8C%D8%B3-%D8%A8%D8%B3%DB%8C%D8%AC-%D9%88%D8%B1%D8%B2%D8%B4%DA%A9%D8%A7%D8%B1%D8%A7%D9%86-%D9%85%DB%8C%D8%AF%D8%A7%D9%86-%D9%88%D8%B1%D8%B2%D8%B4-%D8%B9%D8%B1%D8%B5%D9%87-%D8%A7%DB%8C%D9%85%D8%A7%D9%86-%D9%88-%D8%A7%DB%8C%D8%AB%D8%A7%D8%B1-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": "2026-12-30T18:48:30+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "858c452a90dbb425df3380dbe354ff726fcfe7fe23a140dec506130facd45a6b",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364130/%D8%B9%D8%B1%D8%A7%D9%82%DA%86%DB%8C-%D8%AD%D9%85%D9%84%D9%87-%D8%A8%D9%87-%D9%85%DB%8C%D9%86%D8%A7%D8%A8-%D8%B9%D8%A7%D9%85%D8%AF%D8%A7%D9%86%D9%87-%D8%A8%D8%A7-%D9%85%D9%88%D8%B4%DA%A9-%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D9%88-%D8%A8%D8%A7-%D9%87%D8%AF%D9%81%DB%8C",
+      "source_published_at": "2026-12-30T18:47:40+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "687a16a38bd83c11e301c5a4f5388c7fcdedbd88d7b79ce10102f54e8d578f64",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364067/%D8%B3%DB%8C-%D8%AA%DB%8C-%D8%A7%D8%B3%DA%A9%D9%86-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%AE%D9%88%D8%A7%D9%86%D8%B3%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%AA%D8%B1%D8%AE%DB%8C%D8%B5-%D9%82%D8%B7%D8%B9%D9%87-%D8%A7%D8%B2-%DA%AF%D9%85%D8%B1%DA%A9",
+      "source_published_at": "2026-12-30T18:47:22+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "7fe74099d40b885a72bf0394e0a39310f85f6b96265d1b918a26eb2ad8b1f390",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364111/%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D8%AA%DA%A9%D9%84%DB%8C%D9%81-%DB%B3%D9%87%D8%B2%D8%A7%D8%B1-%D9%88%D8%A7%D8%AD%D8%AF-%D8%B5%D9%86%D9%81%DB%8C-%D9%88-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C-%D8%A8%D9%84%D8%A7%D8%AA%DA%A9%D9%84%DB%8C%D9%81-%D8%AF%D8%B1-%D8%AE%DB%8C%D8%A7%D8%A8%D8%A7%D9%86-%D8%B4%D9%87%DB%8C%D8%AF-%D8%B2%D8%A7%D8%B1%D8%B9",
+      "source_published_at": "2026-12-30T18:46:54+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "fc026e18b12b5e328c8ca3de897709ab304c1d77f8ef6aa5fd3323334da6f4c6",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86363963/%D9%85%D8%AF%DB%8C%D8%B1%DA%A9%D9%84-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%DA%AF%DB%8C%D9%84%D8%A7%D9%86-%D9%81%D8%B9%D8%A7%D9%84%DB%8C%D8%AA-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C-%D9%85%D8%B3%D8%A7%D8%AC%D8%AF-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%85%DB%8C-%DB%8C%D8%A7%D8%A8%D8%AF",
+      "source_published_at": "2026-12-30T18:45:57+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "f94eeb1e04a48c775dd1a7422e3e86498b8eac4c4818b17db61ef275c2bbe16d",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364107/%D9%81%DB%8C%D9%84%D9%85-%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D8%A7%D8%B2-%D8%B4%D9%87%DB%8C%D8%AF-%D8%AD%D8%A7%D8%AF%D8%AB%D9%87-%D8%AA%D8%B1%D9%88%D8%B1%DB%8C%D8%B3%D8%AA%DB%8C-%D9%85%D9%84%D8%A7%D8%B1%D8%AF-%D8%AF%D8%B1-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2",
+      "source_published_at": "2026-12-30T18:45:45+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "70008f68a1565c493b5a9147cb28f7013b086d4f3c0d3bd20402efcd266c5c0c",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364115/%D8%BA%D8%B1%DB%8C%D8%A8-%D8%A2%D8%A8%D8%A7%D8%AF%DB%8C-%D8%A8%D9%87%D8%B1%D9%87-%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D8%AF%DB%8C%D9%BE%D9%84%D9%85%D8%A7%D8%B3%DB%8C-%D8%AF%D8%B1%DB%8C%D8%A7%DB%8C%DB%8C-%D9%85%D9%86%D8%AC%D8%B1-%D8%A8%D9%87-%D8%A7%D8%B1%D8%AA%D9%82%D8%A7",
+      "source_published_at": "2026-12-30T18:44:20+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "321d7df1fcfea999505e103d887430debd74aaa07d6c03daacc6e9db95d2934c",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364104/%DA%AF%D8%B2%D8%A7%D9%81%D9%87-%DA%AF%D9%88%DB%8C%DB%8C-%D9%87%D8%A7%DB%8C-%D9%86%D8%AA%D8%A7%D9%86%DB%8C%D8%A7%D9%87%D9%88-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+      "source_published_at": "2026-12-30T18:41:30+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "1964cab2b1e067d3392ff5cc19fa9613b31e9027971c2291e030a42817f42b6a",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364028/%D9%81%DB%8C%D9%84%D9%85-%D8%A8%D8%AC%D9%86%D9%88%D8%B1%D8%AF-%DB%8C%DA%A9%D8%B5%D8%AF%D8%A7-%D8%AF%D8%B1-%D9%BE%D8%A7%D8%B3%D8%AF%D8%A7%D8%B4%D8%AA-%D8%AD%D9%85%D8%A7%D8%B3%D9%87-%DB%B9-%D8%AF%DB%8C",
+      "source_published_at": "2026-12-30T18:41:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "7407aa804b86595b57f1eb5a8b544feefab919d68a12eaa04c06afe8a0e1a063",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364126/%D8%AC%D8%A7%D8%AF%D9%87-%D8%A7%D8%A8%D8%B1%DB%8C%D8%B4%D9%85-%D8%AA%D8%A7-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D8%B3%D8%A8%D8%B2-%D8%B7%D8%B1%D8%AD-%D8%B3%D9%85%D9%86%D8%A7%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D9%84%D9%88%D8%AA-%D9%87%D9%85%DA%A9%D8%A7%D8%B1%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+      "source_published_at": "2026-12-30T18:40:41+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "9632acd5bd3f279b86d41dba58fc07db93129598df536ac469b21f9201c2afae",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86363925/%D8%A2%D8%BA%D8%A7%D8%B2-%D8%AB%D8%A8%D8%AA-%D9%86%D8%A7%D9%85-%DB%B2%DB%B0%DB%B0-%D9%85%D8%AA%D9%82%D8%A7%D8%B6%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D9%86%D9%87%D8%B6%D8%AA-%D9%85%D9%84%DB%8C-%D9%85%D8%B3%DA%A9%D9%86-%D8%AF%D8%B1-%D8%AA%D9%88%D9%84%D9%85-%D8%B4%D9%87%D8%B1-%D8%B5%D9%88%D9%85%D8%B9%D9%87-%D8%B3%D8%B1%D8%A7",
+      "source_published_at": "2026-12-30T18:38:03+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "238534674918d0cb439e7f31a949bbf7f3c4d9c982c84beab7e5f4ac94ff61a9",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364058/%DA%AF%D9%84%D8%B2%D8%A7%D8%B1-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D9%85%DB%8C%D9%86%D8%A7%D8%A8-%D8%B3%D9%86%D8%AF-%D9%85%D8%B8%D9%84%D9%88%D9%85%DB%8C%D8%AA-%D9%88-%D9%86%D9%85%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D9%82%D8%A7%D9%85%D8%AA-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+      "source_published_at": "2026-12-30T18:33:11+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "cf3c1d4b96563c38f254bfd238f23f5eddb88f9a157595ae5deebd1fbfdf264b",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/news/86364125/%D8%AD%D9%85%D8%A7%D8%B3%D9%87-%D9%86%D9%87%D9%85-%D8%AF%DB%8C-%D8%B9%D8%B2%D8%AA-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D8%A8%D8%B5%DB%8C%D8%B1%D8%AA-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A8%D9%87-%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA",
+      "source_published_at": "2026-12-30T18:32:37+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "9d54a5c10d86479cabb5ecf10d1373aeeae30eb102f69f86724e47f6bf9a9544",
+      "source": "ایرنا",
+      "source_url": "https://www.irna.ir/photo/86364112/%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D8%A8%D8%B2%D8%B1%DA%AF%D8%AF%D8%A7%D8%B4%D8%AA-%DB%B9-%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%A7%D9%87%D9%88%D8%A7%D8%B2",
+      "source_published_at": "2026-12-30T18:32:24+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "5ceedbddfec1d3635da9bf45157bae53d5bfc1a9aa1dd951b67bbf64c42b9577",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905875/%D9%85%D8%AD%D9%85%D8%AF%DB%8C-%D8%B9%D8%B1%D8%A7%D9%82%DB%8C-%D8%AA%D9%87%D8%B0%DB%8C%D8%A8-%D9%86%D9%81%D8%B3-%D9%88-%D8%A7%D8%AE%D9%84%D8%A7%D9%82-%D8%A7%D8%B2-%D8%A7%D8%B1%DA%A9%D8%A7%D9%86-%D8%A7%D8%B5%D9%84%DB%8C-%D8%AD%D9%88%D8%B2%D9%87-%D9%87%D8%A7%DB%8C-%D8%B9%D9%84%D9%85%DB%8C%D9%87-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": "2026-12-30T19:09:36+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "4f085c6047a5b1a9b8262e8033908c37674fca23d9b0c8a19f32afb415b00ac7",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905874/%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%DB%B1%DB%B2%DB%B4-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%AA%D8%B3%D9%87%DB%8C%D9%84%D8%A7%D8%AA-%D8%B3%D9%81%D8%B1-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%A8%D9%87-%DA%A9%D9%87%DA%AF%DB%8C%D9%84%D9%88%DB%8C%D9%87-%D9%88-%D8%A8%D9%88%DB%8C%D8%B1%D8%A7%D8%AD%D9%85%D8%AF",
+      "source_published_at": "2026-12-30T19:09:34+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "3476140e4a1f8ee4674f2b8142905ed888d5110e8eda47975221868bdfb763f0",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905873/%D8%AD%D8%B6%D9%88%D8%B1-%D8%A8%D8%B3%DB%8C%D8%AC%DB%8C%D8%A7%D9%86-%D9%82%D8%B1%DA%86%DA%A9-%D8%AF%D8%B1-%D9%85%DB%8C%D8%A7%D8%AF%DB%8C%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D9%85%D8%B1%D8%AF%D9%85",
+      "source_published_at": "2026-12-30T19:08:44+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "eee64c92316908faf1b25531b925d03351bc66fdce9a2aeb8ed5745debe60096",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905872/%D8%AF%D8%B1-%D8%B3%DB%8C%D9%86%D9%85%D8%A7-%D9%88-%D8%AA%D8%A6%D8%A7%D8%AA%D8%B1-%DA%86%D9%87-%D8%AE%D8%A8%D8%B1-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": "2026-12-30T19:08:41+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "f19883f07c0187cea3cf199f645efa25cfd896d7f5a052e43f0e6c85a6431b6f",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905871/%D8%B3%DB%8C-%D8%A7%D9%86-%D8%A7%D9%86-%D9%86%D8%B4%D8%A7%D9%86%D9%87-%D8%A7%DB%8C-%D8%A7%D8%B2-%D9%81%D8%B1%D9%88%D9%BE%D8%A7%D8%B4%DB%8C-%DA%A9%D9%88%D8%A8%D8%A7-%D8%AF%DB%8C%D8%AF%D9%87-%D9%86%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+      "source_published_at": "2026-12-30T19:06:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "0a0447836be9cd91a6ecb6b9b66202d72079bf9d420e236c598b6b9c5e63ba4d",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905870/%D9%85%D8%B1%D8%AF%D9%85-%D8%AA%D9%85%D8%AF%D9%86-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D9%88-%D8%AA%D9%88%D8%A7%D9%86%D9%85%D9%86%D8%AF%DB%8C-%D9%87%D8%A7%DB%8C-%D8%AF%D9%81%D8%A7%D8%B9%DB%8C-%D8%A7%D8%B2-%D9%85%D8%A4%D9%84%D9%81%D9%87-%D9%87%D8%A7%DB%8C-%D9%82%D8%AF%D8%B1%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+      "source_published_at": "2026-12-30T19:05:49+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "abe781ae5aff30bc5b37cabdce09a6b17d86bab659b7f4a17a7b2865a14dbdf3",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905869/%D8%B1%D9%87%D8%A8%D8%B1-%D8%B4%D9%87%DB%8C%D8%AF-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D8%AA%D9%86%D9%87%D8%A7-%DB%8C%DA%A9-%D8%B1%D9%87%D8%A8%D8%B1-%D8%B3%DB%8C%D8%A7%D8%B3%DB%8C-%D9%86%D8%A8%D9%88%D8%AF",
+      "source_published_at": "2026-12-30T19:02:56+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "d1bc8dbe97d9c046cbcc2bd9eced087c8bce779a24bfa4fd0145f5a55b5f4f9a",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905868/%D8%B4%DA%A9%D9%88%D9%87-%D8%B8%D8%A7%D9%87%D8%B1%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%85%D8%A7%D9%86%D8%B9-%D8%BA%D8%B1%D9%82-%D8%B4%D8%AF%D9%86-%D8%A2%D9%86-%D9%86%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%B4%D8%AF",
+      "source_published_at": "2026-12-30T19:00:25+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "65f1778f15d6cdd6a74208bfec799613b9396016ce8079787bd5cde828a037f3",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905867/%D8%AE%D8%B1%D9%88%D8%AC-%D8%A8%D8%A7%D8%B1-%D8%A7%D8%B2-%D9%85%DB%8C%D8%AF%D8%A7%D9%86-%D9%85%DB%8C%D9%88%D9%87-%D9%88-%D8%AA%D8%B1%D9%87-%D8%A8%D8%A7%D8%B1-%D9%87%D9%85%D8%AF%D8%A7%D9%86-%D8%A8%D8%AF%D9%88%D9%86-%D8%AA%D8%A3%DB%8C%DB%8C%D8%AF-%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3-%D9%85%D9%85%D9%86%D9%88%D8%B9",
+      "source_published_at": "2026-12-30T18:58:38+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "848d2625bda4605a9ef07ec461d6380068c03fd25d0484848f0cbf448c9f490b",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905866/%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D8%B9%D8%B1%D8%A7%D9%82%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D9%86%D9%87%D8%A7-%DA%A9%D8%B4%D9%88%D8%B1%DB%8C-%D8%A8%D9%88%D8%AF-%DA%A9%D9%87-%D8%AF%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84%D9%87-%D8%A8%D8%A7-%D8%AF%D8%A7%D8%B9%D8%B4-%D8%AF%D8%B1-%DA%A9%D9%86%D8%A7%D8%B1",
+      "source_published_at": "2026-12-30T18:58:33+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "8532f706ee7eb248c8066c303255c5e10cbc0eb6204299ff8b1152401543c258",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905865/%D8%AA%D8%A3%DA%A9%DB%8C%D8%AF-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%AC%D9%87%D8%A7%D8%AF-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C-%D9%84%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%B1-%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%B7%D8%B1%D8%AD-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D9%85%D8%B1%D8%BA",
+      "source_published_at": "2026-12-30T18:55:36+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "aeaf63af0ddd9f36165f6d7e462bcd0165069dabbd4fc038653feadb74a16dd9",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905864/%D8%B6%D8%B1%D9%88%D8%B1%D8%AA-%D8%A8%D8%A7%D8%B2%D9%86%DA%AF%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B3%D8%A7%D8%B2%D9%88%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D9%88%D8%AC%D9%88%D8%AF-%D9%88-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D8%B1%D8%AF%D9%85%DB%8C-%D8%AF%D8%B1",
+      "source_published_at": "2026-12-30T18:55:08+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "793a9d78ff66b4c47382b57967d85e2dd91ab2b1a49ba944eea389761fe3c8f2",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905863/%D8%AD%D8%B3%DB%8C%D9%86%DB%8C-%D8%A7%D8%B5%D9%84%D8%A7%D8%AD-%D9%86%D8%B8%D8%A7%D9%85-%D9%85%D8%A7%D9%84%DB%8C%D9%87-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D8%B5%D8%B1%D9%81%D8%A7-%D8%A8%D9%87-%D9%85%D8%B9%D9%86%D8%A7%DB%8C-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D8%A7%D8%B1%D9%82%D8%A7%D9%85-%D9%88-%D8%B1%D8%AF%DB%8C%D9%81-%D9%87%D8%A7%DB%8C",
+      "source_published_at": "2026-12-30T18:54:53+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "ff43e13053196696edbab89cf0facc28a7dd506d091ac3aae335ebbff70b5d6a",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905862/%D8%AF%D9%88-%DA%A9%D8%B4%D8%AA%DB%8C-%DA%AF%DB%8C%D8%B1-%DA%A9%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86%DB%8C-%D8%A8%D9%87-%D9%81%DB%8C%D9%86%D8%A7%D9%84-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D9%87%D8%A7%DB%8C-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%DB%8C-%D8%AA%DB%8C%D9%85-%D9%85%D9%84%DB%8C-%D8%B1%D8%A7%D9%87-%DB%8C%D8%A7%D9%81%D8%AA%D9%86%D8%AF",
+      "source_published_at": "2026-12-30T18:54:37+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "ba372f6e7baa6a04f23a5aa4d65160b84976568a2e2fd63b75fcf6d3bac41dfb",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905860/%DA%A9%D8%B4%D9%81-%D8%A7%D9%86%D8%A8%D8%A7%D8%B1-%D8%A7%D8%AD%D8%AA%DA%A9%D8%A7%D8%B1-%DA%A9%D8%A7%D9%84%D8%A7%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%A7%D8%B3%DB%8C-%D8%A8%D9%87-%D8%A7%D8%B1%D8%B2%D8%B4-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B5%DB%B0%DB%B0-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%B1%DB%8C%D8%A7%D9%84",
+      "source_published_at": "2026-12-30T18:54:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "3fba8c6686889452d705c367e0d25475649fa56f46c2707335da6035d6626530",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905859/%D9%85%D8%A8%DB%8C%D9%86-%D8%B9%D8%B8%DB%8C%D9%85%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%AF%D8%B1-%DA%A9%D8%B1%D8%AF%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%87-%D8%B4%D9%86%D8%A7%D8%B3%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D9%87%D8%A7",
+      "source_published_at": "2026-12-30T18:53:30+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "a2c8fb69002884b08c0fb690638305a1f9ec10c40f7779e6432bb5151b6938e4",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905858/%D8%AF%D8%A7%D9%88%D8%B1-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%B3%D8%B7%D8%AD-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A8%D8%B3%DB%8C%D8%A7%D8%B1-%D8%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA",
+      "source_published_at": "2026-12-30T18:52:49+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "8e43a03a7df5b009e34220da26f4a2da3aece307d4ba0f97e8eaeb06588bd3dd",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905857/%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%81%D9%87%D8%B1%D8%B3%D8%AA-%D9%81%DB%8C%D9%84%D9%85-%D9%87%D8%A7-%D9%88-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87-%D9%87%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%DA%A9%D9%86",
+      "source_published_at": "2026-12-30T18:52:22+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "825c800cb47d42849a7756c51d86bf988427e1291e7edd24cca644135d211f43",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905856/%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D8%AA%D8%A8%D8%B1%DB%8C%D8%B2-%D8%A7%D8%B2-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D9%84%D9%88%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%B1%D9%88%D9%86%D8%AF-%D9%81%D8%B9%D9%84%DB%8C-%D9%88%D8%A7%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C",
+      "source_published_at": "2026-12-30T18:51:41+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "72ccc1ee5d661db61d8fcdd717f3ae3e0d28743a979e1fa537426d80c7eec333",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905854/%D8%B9%D8%B1%D8%A7%D9%82%DA%86%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%B1%D8%A7-%D8%AF%D8%B1-%D9%85%D8%AD%D8%A7%DA%A9%D9%85-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%A8%D8%A7%D8%A8%D8%AA-%D8%AC%D9%86%D8%A7%DB%8C%D8%AA-%D9%85%DB%8C%D9%86%D8%A7%D8%A8-%D9%BE%D8%A7%D8%B3%D8%AE%DA%AF%D9%88",
+      "source_published_at": "2026-12-30T18:51:10+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "c24abe7f96009b0a78dc8b53b13bf9ec6ec6e58724051b8287828d8cb5c0496f",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905853/%D9%BE%D8%B1%D9%88%DB%8C%D8%B2-%D9%81%D8%AA%D8%A7%D8%AD-%D8%AF%D8%B4%D9%85%D9%86-%D8%AF%D8%B1%D8%AD%D8%A7%D9%84-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%B1%DB%8C%D8%B2%DB%8C-%D8%AA%D9%85%D8%A7%D9%85-%D8%B9%DB%8C%D8%A7%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%81%D8%AA%D9%86%D9%87-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": "2026-12-30T18:49:49+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "cc2f3a701f1e092125df08910d1c8be8de3bf11d61e17d2237132b4d26056ca8",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905852/%DB%B2%DB%B4%DB%B4-%D8%AD%D9%85%D9%84%D9%87-%D9%87%D9%88%D8%A7%DB%8C%DB%8C-%D9%88-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D9%87-%DB%8C%D9%85%D9%86-%D8%B7%DB%8C-%DB%B2%DB%B4-%D8%B3%D8%A7%D8%B9%D8%AA-%DA%AF%D8%B0%D8%B4%D8%AA%D9%87",
+      "source_published_at": "2026-12-30T18:48:46+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "218db469986561762ec4ad604c7659c69df1b202dd8bf8dc283b812c29f5729c",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905851/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AD%D9%85%D9%84%D9%87-%D8%B1%DA%98%DB%8C%D9%85-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA%DB%8C-%D8%A8%D9%87-%DB%8C%DA%A9-%D8%A7%D8%AA%D9%88%D8%A8%D9%88%D8%B3-%D8%AF%D8%B1-%D8%B4%D9%85%D8%A7%D9%84-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%B1%D8%A7-%D9%85%D8%AD%DA%A9%D9%88%D9%85",
+      "source_published_at": "2026-12-30T18:47:49+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "faa6b423b38a5d585e9fce153c823408cecf80b7d40deef08f958235b846cf9e",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905850/%DA%A9%D8%B4%D9%81-%DB%B6%DB%B0-%DA%A9%DB%8C%D9%84%D9%88%DA%AF%D8%B1%D9%85-%D8%AA%D8%B1%DB%8C%D8%A7%DA%A9-%D8%AF%D8%B1-%D9%85%D8%AD%D9%88%D8%B1-%DB%8C%D8%A7%D8%B3%D9%88%D8%AC-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86",
+      "source_published_at": "2026-12-30T18:42:42+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "0b081b2215527c78884051c17e2aeb06c1a12941f6a953d1ed2dc5e7383e974b",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905849/%D9%85%D9%88%D8%B3%D9%88%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1-%D9%85%D8%B1%D8%AF%D9%85-%D8%AF%D8%B1-%D8%AA%D8%AC%D9%85%D8%B9%D8%A7%D8%AA-%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86%D8%AF-%D8%A7%D8%B2-%D8%A7%D9%82%D8%AF%D8%A7%D9%85%D8%A7%D8%AA-%D9%86%D9%81%D9%88%D8%B0%DB%8C-%D9%87%D8%A7-%D8%AC%D9%84%D9%88%DA%AF%DB%8C%D8%B1%DB%8C",
+      "source_published_at": "2026-12-30T18:41:05+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "60e3dcb8e09a41061912af2cd9ceb1f6460ef4e7ba56828e05bbe8cbecce6fb8",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905848/%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%DA%A9%D9%88%D8%A8%D8%A7-%D8%A7%D8%B2-%D8%AD%D9%82-%D8%AE%D9%88%D8%AF-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D9%85-%DA%A9%D8%B1%D8%AF",
+      "source_published_at": "2026-12-30T18:36:17+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "9c6d48838ae821a66f3e346ffda310c5abbc5901deb26b5c079196547d25dc90",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905847/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D9%85%D8%A7%D9%84%DB%8C-%D8%AF%D8%B1-%D8%B4%D8%B1%D8%A7%DB%8C%D8%B7-%D8%AC%D9%86%DA%AF-%D9%88-%D8%AA%D8%AD%D8%B1%DB%8C%D9%85-%D8%AF%D8%B1-%D8%AC%D9%84%D8%B3%D9%87-%D8%B4%D9%88%D8%B1%D8%A7%DB%8C",
+      "source_published_at": "2026-12-30T18:32:03+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "d976d91fe4d915e8de5de06213b58f26e9597e55bf3c37c3a1307faa61f83c25",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905845/%DA%A9%D8%B4%D9%81-%D9%88-%D8%B6%D8%A8%D8%B7-%DB%B8-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%85%D8%A7%DB%8C%D9%86%D8%B1-%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2-%D8%AF%D8%B1-%D9%82%D9%85",
+      "source_published_at": "2026-12-30T18:31:38+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "43d5c3cef15538887fa59141e1f20b6b81c57f14e7b79b09fc486fb92640a14d",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905729/%DB%8C%DA%A9-%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D8%AF%D8%B1-%D9%85%D9%88%D8%B1%D8%AF-%D8%B3%D8%B1%D9%86%D9%88%D8%B4%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE",
+      "source_published_at": "2026-12-30T18:30:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "e0803a75c781452c05265c084c917ef880a1e4f47841f59534274191a69af881",
+      "source": "ایسنا",
+      "source_url": "https://www.isna.ir/news/1405100905844/%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D8%A8%D8%A7%DB%8C-%D9%BE%D9%84%DB%8C%D9%86-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D9%87%D9%88%D8%A7%D8%B2-%D8%A8%D9%87-%D8%A8%D9%87%D8%B1%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%B1%D8%B3%DB%8C%D8%AF",
+      "source_published_at": "2026-12-30T18:26:43+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "f0e7f98d2137e4b0af1b004685e1f7b2abd45525c2549fe8f2a6d25ec13b70d4",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/photo/7059258/%D8%A7%D8%AC%D9%84%D8%A7%D8%B3%DB%8C%D9%87-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1%DB%8C-%D8%A7%D9%86%D8%AF%DB%8C%D8%B4%DA%A9%D8%AF%D9%87-%D9%87%D8%A7%DB%8C-%D8%AD%DA%A9%D9%85%D8%B1%D8%A7%D9%86%DB%8C-%D9%88-%D9%82%D8%A7%D9%86%D9%88%D9%86-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C",
+      "source_published_at": "2026-12-30T19:09:05+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "dbbb6cada26a5298a322f1e5bf7aa4fa84e42d05186e7eb9e0046815cf6f99d4",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059256/%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D9%87-%D8%A8%D8%A7%D8%B2%D9%86%D8%B4%D8%B3%D8%AA%DA%AF%D8%A7%D9%86-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%DB%8C-%D8%A7%D8%B2-%D8%AF%D9%88%D9%84%D8%AA-%D8%A8%D9%86-%D8%B3%D9%87-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86%DB%8C-%D9%88-%D8%A8%D8%AF%D9%87%DB%8C-%D9%87%D8%A7%DB%8C",
+      "source_published_at": "2026-12-30T19:08:35+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "7ef6668b3e4dd7b62f47f6f93fbdbf0125494edcfd52d162311129bddcb9974d",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059253/%D8%B9%D8%B2%DB%8C%D8%B2%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A7%D8%B2-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D9%87-%D8%AA%D8%A7-%D8%AC%D9%86%DA%AF-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%A7%D8%B1%D8%A7%D8%AF%D9%87-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B2%D8%A7%D9%86%D9%88",
+      "source_published_at": "2026-12-30T19:02:27+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "47d751a63d57cfb38a3e06ddb8a5ea66da441dc020ab9e63d22a73957af38088",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059226/%D8%B1%D8%B3%DB%8C%D8%AF%DA%AF%DB%8C-%D8%AA%D8%AE%D8%B5%D8%B5%DB%8C-%D9%88-%D9%87%D9%85%D8%A7%D9%87%D9%86%DA%AF-%D8%A8%D9%87-%D9%85%D9%88%D8%A7%D9%86%D8%B9-%D8%AD%D9%82%D9%88%D9%82%DB%8C-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%B1%D9%88%DB%8C%DA%A9%D8%B1%D8%AF-%D8%A7%D8%B5%D9%84%DB%8C",
+      "source_published_at": "2026-12-30T19:00:33+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "98fdd58e301991431c9f506a0a5ee15397f96766d1cab73917d89dbb975024ce",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059085/%D8%AA%D8%AE%D8%B5%DB%8C%D8%B5-%D8%B5%D8%AF%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-%D9%BE%D8%B1%D9%88%DA%98%D9%87-%D9%87%D8%A7%DB%8C-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C-%D9%88-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D8%B6%D8%B1%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": "2026-12-30T18:59:19+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "68e703f28d6af93dd6f7aaa749a3a5c7b972efae08c1c57ae83c7f5e60236de0",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059252/%D8%B3%D8%B1%D9%87%D9%86%DA%AF-%D8%A7%D9%85%DB%8C%D9%86%DB%8C-%D8%AD%D8%B6%D9%88%D8%B1-%D9%85%D8%B1%D8%AF%D9%85-%D8%AF%D8%B1-%D9%85%DB%8C%D8%AF%D8%A7%D9%86-%D9%BE%D8%B4%D8%AA%D9%88%D8%A7%D9%86%D9%87-%D8%A7%D9%82%D8%AA%D8%AF%D8%A7%D8%B1-%D9%88-%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA-%DA%A9%D8%B4%D9%88%D8%B1",
+      "source_published_at": "2026-12-30T18:58:26+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "24c00745aa6564f13dc89308e8bb220ec34dd0b601f3f00ad29f454ad8c64269",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059216/%D8%A8%D8%B3%D8%AA%D8%B1%D8%B3%D8%A7%D8%B2%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%DB%8C%DA%A9-%D9%87%D9%85%D8%A7%D9%88%D8%B1%D8%AF%DB%8C-%D8%B5%D9%86%D9%81%DB%8C-%D8%A8%D9%87-%D9%85%DB%8C%D8%B2%D8%A8%D8%A7%D9%86%DB%8C-%D8%AE%D8%A7%D9%86%D9%87-%D8%B1%D9%88%D8%B2%D9%86%D8%A7%D9%85%D9%87-%D9%86%DA%AF%D8%A7%D8%B1%D8%A7%D9%86",
+      "source_published_at": "2026-12-30T18:57:24+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "9dd8cfe55e33b6f9a35ef7618567da530b3c35fbbf35d47373b0a902c984b0cc",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/photo/7059249/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD%DB%8C%D9%87-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%D9%81%D9%88%D8%AA%D8%B3%D8%A7%D9%84-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D8%AF%D8%A7%D9%85%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1",
+      "source_published_at": "2026-12-30T18:56:35+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "81ec6d65509a8e4068bc0e3281c1ea6e3f6b9c4f92239c2812c269fd2bb63f48",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059245/%D8%A2%DB%8C%D8%AA-%D8%A7%D9%84%D9%84%D9%87-%D9%81%D9%84%D8%A7%D8%AD%D8%AA%DB%8C-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D9%88%D8%AD%D8%AF%D8%AA-%D8%AA%D9%88%D8%B7%D8%A6%D9%87-%D9%87%D8%A7%DB%8C-%D8%AF%D8%B4%D9%85%D9%86%D8%A7%D9%86-%D8%B1%D8%A7-%D9%86%D8%A7%DA%A9%D8%A7%D9%85",
+      "source_published_at": "2026-12-30T18:51:49+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "504e569462095d633938f765390dca5859fac166148a4d9cef4f067105abeef3",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059246/%DA%A9%D8%B4%D9%81-%DB%8C%DA%A9-%D8%AA%D9%86-%D8%B4%DB%8C%D8%B4%D9%87-%D9%88-%D9%87%D8%B1%D9%88%D8%A6%DB%8C%D9%86-%D8%AF%D8%B1-%D9%82%D9%85",
+      "source_published_at": "2026-12-30T18:49:02+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "ee0f3edec3a23d70b60a11010a5b7ab92f8fc386931a9d0fbedbd58b2c16274d",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059244/%D9%87%D8%B1%D8%B3%DB%8C%D9%86-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D8%B4%D8%AF%D9%86-%D8%A8%D9%87-%D8%A7%D9%84%DA%AF%D9%88%DB%8C-%D9%85%D9%84%DB%8C-%D9%BE%D8%B2%D8%B4%DA%A9-%D8%AE%D8%A7%D9%86%D9%88%D8%A7%D8%AF%D9%87-%D8%B1%D8%A7-%D8%AF%D8%A7%D8%B1%D8%AF",
+      "source_published_at": "2026-12-30T18:48:23+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "0ba581d558eb7d2263392d2741d55ce5b369e61adfbd0010cd61237a9144b59b",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059241/%D9%85%D9%88%D9%81%D9%82%DB%8C%D8%AA-%D9%BE%D8%B2%D8%B4%DA%A9-%D8%AE%D8%A7%D9%86%D9%88%D8%A7%D8%AF%D9%87-%D8%AF%D8%B1-%D9%87%D8%B1%D8%B3%DB%8C%D9%86-%D8%AD%D8%A7%D8%B5%D9%84-%D9%87%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%DB%8C-%D9%86%D8%B8%D8%A7%D9%85-%D8%B3%D9%84%D8%A7%D9%85%D8%AA-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": "2026-12-30T18:46:45+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "814e3db13aa646574adf7f257033e4da9bb8b76366ac59a5af8f739bdf9e4508",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059235/%D8%A8%D8%B5%DB%8C%D8%B1%D8%AA-%D9%88-%D8%AA%D8%A8%D8%B9%DB%8C%D8%AA-%D8%A7%D8%B2-%D9%88%D9%84%D8%A7%DB%8C%D8%AA-%D8%B1%D9%85%D8%B2-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": "2026-12-30T18:44:06+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "a9b1e32122c4d3ac5e946ce4e2534e4255b6e8832d9047c052fd91e609f4ce32",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059234/%D8%B3%D9%88%D9%85%DB%8C%D9%86-%D9%87%D9%85%D8%A7%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%B9%D9%84%D9%88%D9%85-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%DB%8C-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%AF%D8%B1-%D9%82%D9%85-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+      "source_published_at": "2026-12-30T18:41:24+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "012589832617fc203203a1ddad04b2029b36dc04752f9d45a6e7193b6a3ffb39",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059232/%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%A7%DA%A9%D8%B3%D8%AA%D8%A7%D9%86-%D8%AF%D8%B1-%DA%AF%D8%B0%D8%B1-%D8%A7%D8%B9%D8%B5%D8%A7%D8%B1-%D8%AF%D8%B1-%DA%A9%D8%A7%D8%B4%D8%A7%D9%86-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%B4%D8%AF",
+      "source_published_at": "2026-12-30T18:40:12+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "58e2e44dbea607a043c152aac25955924f9e10457e998bc11e648a8e0e02eba4",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059228/%D8%AD%D9%85%D8%A7%D8%B3%D9%87-%DB%B9-%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B1%D8%AF%D9%85%DB%8C-%DA%A9%D8%A7%D8%B4%D9%85%D8%B1",
+      "source_published_at": "2026-12-30T18:31:56+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "6a4b7db4139fbc663f28998ce1e065ae0a3169df04482f7144ae1d2f217be094",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7058136/%D8%A8%D8%A7%D8%B2%D8%AA%D8%A7%D8%A8-%D9%BE%DB%8C%D8%A7%D9%85%D8%AF%D9%87%D8%A7%DB%8C-%D8%AC%D9%86%DA%AF-%D8%B9%D9%84%DB%8C%D9%87-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D8%B3%D8%A7%D9%86%D9%87-%D9%87%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86",
+      "source_published_at": "2026-12-30T18:30:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "31edf00aa2b03faec84f313974477208a27a7eb3f6cb1fb19a4e7464724c13df",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059151/%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D8%AA%D9%84%D9%81%D8%A7%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A7%D9%88%DA%A9%D8%B1%D8%A7%DB%8C%D9%86-%D8%A8%D9%87-%DA%A9%D9%88%D8%B1%D8%B3%DA%A9-%D8%B1%D9%88%D8%B3%DB%8C%D9%87-%DB%B1%DB%B5-%D9%86%D9%81%D8%B1-%DA%A9%D8%B4%D8%AA%D9%87-%D9%88-%DB%B4%DB%B0-%D8%AA%D9%86",
+      "source_published_at": "2026-12-30T18:29:17+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "0b69034980c498be1449decdd89a7fa8e3ba32c3af07a3e377dc9e6d21fb314c",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7058719/%D9%81%DA%A9%D8%AA-%DA%86%DA%A9-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1%DB%8C-%DA%A9%D9%87-%DB%B9-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AA%DA%A9%D8%B0%DB%8C%D8%A8-%D8%B4%D8%AF%D9%86%D8%AF",
+      "source_published_at": "2026-12-30T18:25:34+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "839af938cf68e8d6f302be54b7d995d7f0adab7ec533b3187c76254a17346ded",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059220/%DA%A9%D8%AF%D8%AE%D8%AF%D8%A7%DB%8C%DB%8C-%D9%87%D8%AF%D9%81-%D8%AF%D8%B4%D9%85%D9%86%D8%A7%D9%86-%D8%A7%DB%8C%D8%AC%D8%A7%D8%AF-%D8%B4%DA%A9%D8%A7%D9%81-%D8%AF%D8%B1-%D9%88%D8%AD%D8%AF%D8%AA-%D9%85%D9%84%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": "2026-12-30T18:20:10+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "f4ca1eeef1cb3b97f5bf816649e73d58b98873a2e19386e8d6afc2520b6260d2",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059217/%D8%A2%DB%8C%D8%AA-%D8%A7%D9%84%D9%84%D9%87-%D8%BA%D9%81%D9%88%D8%B1%DB%8C-%D8%AD%D9%85%D8%A7%D8%B3%D9%87%DB%B9%D8%AF%DB%8C-%D8%A7%D9%85%D8%B3%D8%A7%D9%84-%D8%A8%D8%A7-%D9%85%D8%B7%D8%A7%D9%84%D8%A8%D9%87-%D8%AE%D9%88%D9%86-%D8%A7%D9%85%D8%A7%D9%85-%D8%B4%D9%87%DB%8C%D8%AF-%D9%88-%D8%B4%D9%87%D8%AF%D8%A7",
+      "source_published_at": "2026-12-30T18:19:27+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "3f817b9a8b7407ec9b69cf48368fcc93caf3f4f0a1f7779b5780dc4c9781a23c",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059214/%D9%82%D8%B7%D8%B9-%D8%AA%D9%84%D9%81%D9%86-%D9%87%D9%85%D8%B1%D8%A7%D9%87-%D8%AF%D8%B1-%D8%B3%D9%85%DB%8C%D8%B1%D9%85-%D8%A8%D8%B1%D8%B7%D8%B1%D9%81-%D8%B4%D8%AF-%D8%AD%D9%81%D8%A7%D8%B1%DB%8C-%D8%BA%DB%8C%D8%B1%D8%A7%D8%B5%D9%88%D9%84%DB%8C-%D9%81%DB%8C%D8%A8%D8%B1-%D9%86%D9%88%D8%B1%DB%8C-%D8%B1%D8%A7",
+      "source_published_at": "2026-12-30T18:16:58+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "5bba7d126f41890ab4dd8cd05b69e39cfa98a05b1804aa31010482d1643ee409",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059215/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%86%D8%A7%D8%B1%D9%86%D8%AC%DB%8C-%D8%AF%D8%B1-%D8%A7%DB%8C%D9%84%D8%A7%D9%85-%D8%A7%D8%B2-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D8%B3%DB%8C%D9%84%D8%A7%D8%A8%DB%8C-%D8%B4%D8%AF%D9%86-%D9%85%D8%B3%DB%8C%D9%84-%D9%87%D8%A7-%D8%AA%D8%A7-%DA%A9%D8%A7%D9%87%D8%B4-%D8%AF%D9%85%D8%A7",
+      "source_published_at": "2026-12-30T18:16:37+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "95c6e175cb555ff6493ca97efa880c02a7bbeb9f27453a7978c340f655600dea",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059213/%D9%85%D8%B3%D9%85%D9%88%D9%85%DB%8C%D8%AA-%DB%B1%DB%B3%DB%B8-%D9%86%D9%81%D8%B1-%D8%A8%D8%A7-%DA%AF%D8%A7%D8%B2-%D9%85%D9%88%D9%86%D9%88%DA%A9%D8%B3%DB%8C%D8%AF%DA%A9%D8%B1%D8%A8%D9%86-%D8%AF%D8%B1-%D9%82%D9%85-%D8%B7%DB%8C-%D8%B3%D8%A7%D9%84-%D8%AC%D8%A7%D8%B1%DB%8C",
+      "source_published_at": "2026-12-30T18:15:56+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "e1f2ff7c0018921d37cd52b7a65975d3e005cff82a2f29e847faa727dd41a921",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059212/%D8%B4%D8%A7%DB%8C%D8%B9%D8%A7%D8%AA-%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1-%D9%85%D8%AD%D8%AF%D9%88%D8%AF%D9%87-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%DA%A9%D8%A7%D8%B1%D9%88%D9%86-%D8%B5%D8%AD%D8%AA-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF",
+      "source_published_at": "2026-12-30T18:15:47+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "5fcfe3031265493e0defe1414f2910d928a5f9a1338520b04efe4049bb40f5bf",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059039/%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%AA-%DA%A9%D8%B4%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D8%B3%D8%AA%D9%82%D9%84-%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%81%D8%B9-%D8%A8%D8%A7-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D9%87-%DA%A9%D9%88%D8%A8%D8%A7",
+      "source_published_at": "2026-12-30T18:15:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "2c61569411f2b9c9e0c97f76e85e04e29323d8b48b6342cd155e8206c7f12bc7",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059211/%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D8%B4%D8%B9%D8%A8%D9%87-%D9%85%D8%B1%DA%A9%D8%B2-%D8%B1%D8%A7%D9%87%D8%A8%D8%B1%DB%8C-%D9%BE%DB%8C%D8%A7%D9%85-%D9%86%D9%87%D8%B6%D8%AA-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AF%D8%B1-%D8%AE%D9%88%D8%B2%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D8%B4%D8%AF",
+      "source_published_at": "2026-12-30T18:10:36+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "1d2351d078c6d30b853902f69ce2e9715a9e109a349bcbb39dae5e93e7249c4c",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059207/%D8%AF%D8%A7%D9%86%D8%B4-%D8%A2%D9%85%D9%88%D8%B2%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%A8%D8%A7-%D8%A2%D9%81%D8%AA%D8%A7%D8%A8-%D8%A7%D9%85%DB%8C%D8%AF-%D8%B3%D9%81%DB%8C%D8%B1-%D9%81%D8%B1%D9%87%D9%86%DA%AF-%D8%A7%DB%8C%D8%AB%D8%A7%D8%B1-%D9%88-%D8%B4%D9%87%D8%A7%D8%AF%D8%AA",
+      "source_published_at": "2026-12-30T18:09:27+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "6e5cf273050a00ec7316d436f10405206212d0b3d961f8a49455da35d9431c14",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7058623/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%88%D8%B1%D9%88%D8%AF-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D8%A8%D8%A7%D8%B1%D8%B4%DB%8C-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%A7%D8%B2-%D9%81%D8%B1%D8%AF%D8%A7-%D9%87%D9%88%D8%A7-%D8%AF%D8%B1-%DB%B2%DB%B7-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86%DB%8C",
+      "source_published_at": "2026-12-30T18:09:07+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "20432cbd489b4da839f2ca22f5672843f721dbb0213a50462d13ac9da5b430dc",
+      "source": "خبرگزاری مهر",
+      "source_url": "https://www.mehrnews.com/news/7059205/%D8%AF%D8%B1%D8%A8%DB%8C-%D8%AD%D8%B3%D8%A7%D8%B3-%D9%81%D9%88%D8%AA%D8%A8%D8%A7%D9%84-%D8%B2%D9%86%D8%A7%D9%86-%DA%A9%D8%B1%D9%85%D8%A7%D9%86-%D8%A8%D8%A7-%D8%AD%D8%B6%D9%88%D8%B1-VAR-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
+      "source_published_at": "2026-12-30T18:05:20+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "f9deec57a9953b624e3f1d0ba8328ee35f5f125c727509693f159105211b1b8b",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217495/عراقچی-آمریکا-را-وادار-می-کنیم-مسئولیت-جنایت-در-میناب-را-بپذیرد",
+      "source_published_at": "2026-12-30T19:06:08+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "dc47f52040ca4fec9b8b75a6470b08acce792adbefa4541afef828a558f35eb6",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217494/244-حمله-هوایی-و-موشکی-عربستان-به-یمن-طی-24-ساعت",
+      "source_published_at": "2026-12-30T19:03:02+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "a546a7ff72171f930f6f6102e7530004b1dc9a281683d5fb5e2e11914a54804d",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217492/انتقاد-یمن-از-سازمان-ملل-به-دلیل-سکوت-در-برابر-حملات-عربستان",
+      "source_published_at": "2026-12-30T18:46:54+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "2fd6362d2c911d6e2cee2ed71dbe459299d4b675d6f5191306019321fd42de9d",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217491/درخواست-از-قوه-قضاییه-صفحه-های-مجازی-گنج-یابی-مسدود-شود",
+      "source_published_at": "2026-12-30T18:42:07+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "c82ad9b93fffcbc6aaf9407222d017068663423ec85d349c68bf049b76d084fe",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217489/بقایی-شرارت-مداخله-گران-بی-پاسخ-نخواهد-ماند",
+      "source_published_at": "2026-12-30T18:37:42+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "36e59a7b424a3827179c1035fedebc970be2d92f0915faba73e567e8aa4a8144",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217488/پزشکیان-میناب-را-تنها-نمی-گذاریم",
+      "source_published_at": "2026-12-30T18:32:08+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "8ff2694968bdcce10a487cbfab8b7daa4ed6ba9f5edca35e35f7fa09cf7dcbd6",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217487/سرنگونی-یک-پهپاد-ترکیه-ای-در-آسمان-صعده",
+      "source_published_at": "2026-12-30T18:12:50+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "720db1287ad14ebec1d899fe4840ce7a2cb91482ff10d4bddf8930b90a1345c5",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217486/ادعای-ترامپ-کوبای-آزاد-خواهیم-داشت",
+      "source_published_at": "2026-12-30T17:48:38+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "13dd2bdf280db68e31e559bb07398127127fbedd25de7e7d127fd0c3af879750",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217485/پاشینیان-ارمنستان-را-در-اتحادیه-اروپا-می-بینم",
+      "source_published_at": "2026-12-30T17:45:19+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "ca30168a469b88c1a4c624bf9b115ac4f1110eedb3ada141e30040a59b6640d6",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217484/آیزنکوت-ظرف-140-روز-طرحی-جدید-برای-امنیت-ملی-را-روی-میز-دولت-قرار-خواهم-داد",
+      "source_published_at": "2026-12-30T17:43:02+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "29a1adc278d84df0829fcbc9c199ac2b73912873d7ad172e002582d208b2116b",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217483/سعید-جلیلی-انتقام-بگیرید",
+      "source_published_at": "2026-12-30T17:38:04+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "7c9fe6104778e0f8b7500f23791a13ebb5b41ee64bac0291608bbbb64374f055",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217393/مقایسه-قیمت-خودرو-در-ایران-و-عراق-از-پراید-و-سمند-تا-تویوتا-و-هیوندای-جدول-و-عکس-ها",
+      "source_published_at": "2026-12-30T17:28:27+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "8f9987a9f507cf84c9cd2cbc4ff2a4cefdcc48472dc1251f429cf6f01084985e",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217482/سعید-اسماعیلی-با-20-پیروزی-پیاپی-مقتدرترین-فرنگی-کار-جهان-شد",
+      "source_published_at": "2026-12-30T17:28:08+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "6e9359123a9150646ec15cc535803f64e55d5aabe07b31b449ab84b2734efa1f",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217426/ماجرای-پرواز-محرمانه-آمریکا-به-خاورمیانه-خلبان-ها-لباس-فضایی-پوشیده-بودند-حتی-اسرائیل-هم-خبر-نداشت-عکس",
+      "source_published_at": "2026-12-30T17:17:04+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "a0c662bab509700e7dfc979bdefb807282fb7c2d6ff6f29ced911a1a7294dffa",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217481/لغو-طرح-زوج-وفرد-از-درب-منزل-در-تهران-از-فردا-باران-به-داد-پایتخت-رسید",
+      "source_published_at": "2026-12-30T17:13:25+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "84bb3724b9de7bbba5bff87facb894393ba356deb599860bb3ddc2bae2bfd0c7",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217479/وزارت-نیرو-واردات-برق-از-ترکیه-در-دستور-کار-است",
+      "source_published_at": "2026-12-30T16:59:32+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "3ef5e6f67fcd04e737afff17d489e666fb94d07841213f7b45866078b322d586",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217478/4-عملیات-نظامی-یمن-علیه-اهدافی-در-عمق-عربستان",
+      "source_published_at": "2026-12-30T16:56:22+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "d110fbee14bc1bda362ef016db9bb095cea46d3291d9f1f4ee9a90ceb6e0c73a",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217477/درخواست-فوری-مصطفی-معین-از-پزشکیان-درباره-میرحسین-موسوی-این-بار-سخن-از-جان-انسان-است",
+      "source_published_at": "2026-12-30T16:54:04+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "bf154ffdaa18ddad7ff0c1828cdfe7772523012b135b6a20b5ca094e7396a6d4",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217475/از-تصمیم-تا-عمل-چگونه-تغییرات-کوچک-را-به-عادت-های-ماندگار-تبدیل-کنیم",
+      "source_published_at": "2026-12-30T16:53:07+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "ca3d478d88c75dd22198c0fe28155a3ba4828832d28c48b669a4c5b8cdf14b90",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217476/اهدای-فرش-دستباف-با-تصویر-دبیرکل-سازمان-ملل-از-سوی-ایران-عکس",
+      "source_published_at": "2026-12-30T16:47:53+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "37224bfa5fb916929bc398d7bf6230626cacc29ff4361f2e861b1af0263960f9",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217474/تصادف-مرگبار-پژو-پارس-در-مرند-برخورد-با-تیر-برق-جان-2-نفر-را-گرفت",
+      "source_published_at": "2026-12-30T16:39:53+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "eaaa84c6a62c8a438ba8741ac0f2c3d7fcf44acb4c2f985dede5a8f74fadd6e8",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217472/هوش-مصنوعی-اهرم-جدید-خلق-ثروت-در-کسب-وکارها-چگونه-با-منابع-کمتر-ارزش-بیشتری-خلق-کنیم",
+      "source_published_at": "2026-12-30T16:35:20+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "19c8a12f878d6a2ac19241eab4aef281809d4c908b8d9b857d301216b643d4ac",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217473/تحویل-10-هزار-عدد-سیلندر-گاز-مایع-به-جمعیت-هلال-احمر-عکس",
+      "source_published_at": "2026-12-30T16:31:55+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "b840399da37a70469f62bf5c9c9494d4ffffad18b6fb1b5942c78da7e73c7cf0",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217471/2-شهید-حمله-موساد-در-انفجار-صفادشت-عکس",
+      "source_published_at": "2026-12-30T16:27:44+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "643e3964c8e9d23109bb4c9b06f353eb4dc7b5b7abecc47114611f975fac5205",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217470/بیزیم-تبریز-و-روایت-تازه-ای-از-نقش-اتاق-بازرگانی-در-جامعه",
+      "source_published_at": "2026-12-30T16:27:34+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "e5b2d3f6b1cd281377161e682cf01ced7ba421e445f2d890185f5891f939a278",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217469/نشست-صمیمی-جمعی-از-مدیران-رسانه-عکس",
+      "source_published_at": "2026-12-30T16:26:26+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "d88edad2b6a64a18d399b664995482d7eab529310fce3c0aefc1b84da3c594c1",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217467/حسین-علیزاده-در-یادبود-فرهمند-متأسفانه-در-جامعه-ما-استعدادها-از-بین-می-روند",
+      "source_published_at": "2026-12-30T16:14:46+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "1bccb8ce269484168907b38a2a4d43b1d845ba221e2cd3ee831cd2070a86ad06",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217466/افزایش-100-درصدی-حقوق-معلمان-در-بودجه-سال-آینده-پیگیری-می-شود",
+      "source_published_at": "2026-12-30T16:08:13+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "1bfa6bfbedc989536957ef81c47e14cc816f1e3e8e8809541477f6e34831544e",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217468/امنیت-ملی-اسم-رمز-ترامپ",
+      "source_published_at": "2026-12-30T16:07:31+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "20deb398f87b7f7bb39e7a84448ec62a2af399bd445488a1074df14f24bc7f3e",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217464/بخاری-بدون-لوله-در-مشهد-جان-مرد-جوان-را-گرفت",
+      "source_published_at": "2026-12-30T16:01:20+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "4524104872f2a895b919fbd3cd6f45e3450fb68459ec54b41214e2094d153e08",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217463/مسابقات-کشتی-قهرمانی-ایران-حذف-دو-مدال-آور-جهانی-در-یک-روز",
+      "source_published_at": "2026-12-30T15:59:34+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "e1b320328b7e193928c5e8ea1cab7b2cbec1d0c90c8296827959f74b1518d32c",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217462/حضور-مدیران-استقلال-در-ورزشگاه-شب-تلخ-سردار-آزمون-در-دبی",
+      "source_published_at": "2026-12-30T15:57:53+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "47e41ce56262d2462bd2655f5d8318d45581c230a1df1a8d87d4d48652103072",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217461/مراجعه-به-کلانتری-ها-تغییر-می-کند-خدمات-پلیس-از-طریق-سامانه-ها-ارائه-می-شود",
+      "source_published_at": "2026-12-30T15:55:19+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "aecb8baefa94db62dcf0aaef19231ca080f89da23ae95fb01952241eb5f00de0",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217460/برد-نفس-گیر-شاگردان-منصوریان-در-عراق-صدرنشینی-همچنان-در-دسترس-است",
+      "source_published_at": "2026-12-30T15:53:50+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "b81a3c518ec0fd79067aa51424e9240a28bdcf51075eb21f72e47fb740914177",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217465/متهم-پرونده-50-میلیون-یورویی-دستگیر-شد",
+      "source_published_at": "2026-12-30T15:48:23+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "329c727cad2abf78fcf1c4e93d4d8218ccc34b059d36728022987f3effa3e9bd",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217459/یحیی-سریع-ادعای-شلیک-موشک-بالستیک-به-شهر-تعز-را-قاطعانه-رد-می-کنیم",
+      "source_published_at": "2026-12-30T15:38:46+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "8a9320ef7541481a1467801c72cc57a84629013518fca3aa7c750777f407e7ad",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217458/عارف-مقابله-ما-با-آمریکا-و-رژیم-صهیونیستی-تازه-آغاز-شده-است",
+      "source_published_at": "2026-12-30T15:33:03+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "5863678030d334bf48b2a42498249f3e3be7bf57e20793371c732c1172b97302",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217457/شمار-فلسطینیان-در-جهان-به-حدود-15-8-میلیون-نفر-رسید",
+      "source_published_at": "2026-12-30T15:24:43+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "671eeef51959e2e3dcc03abb84f2d051de2d3801e15f39f046ddc200fefbed95",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217454/ساخت-زیرخاکی-5-به-نیمه-رسید",
+      "source_published_at": "2026-12-30T15:22:20+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "54008fe0f569f6696e38bc9f1699d58c1e374551f476712a8ef02aa167862390",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217456/حمله-پهپادی-اسرائیل-به-یک-اتوبوس-در-شمال-لبنان",
+      "source_published_at": "2026-12-30T15:13:02+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "4aa9f59fbf89d80391869bce9868dcc1dd3c9a982d9e5ee8df79070dfc4614fb",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217453/توقیف-نمایش-حمیدرضا-آذرنگ",
+      "source_published_at": "2026-12-30T15:04:47+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "21cd91616ef30bc7630d1f55ea8b30a8920a41ee763dc3aab4bbb70a16fa5585",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217455/ارتش-آتش-سوزی-یک-نفتکش-دیگر-در-شرق-تنگه-هرمز",
+      "source_published_at": "2026-12-30T14:59:28+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "63db9a485d09b8edbc91817ad199d5bf63d55c2896b7bb0838b642bae7477f84",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217452/ترامپ-با-پوتین-گفت-و-گو-کردم-او-خواهان-پایان-دادن-به-جنگ-با-اوکراین-است",
+      "source_published_at": "2026-12-30T14:49:45+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "df8f24765c0e09e7353b14821bda2d129af37d54da3fc707c758d687f853f8a3",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217451/رئیس-جمهور-کوبا-تاسیسات-ادعایی-ترامپ-قابلمه-و-ماهیتابه-مونتاژ-می-کردند",
+      "source_published_at": "2026-12-30T14:45:44+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "55e050cdf6b50fc50069dbb089276a486ff8409eb97b5a17f45ea9d26f1a7511",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217450/مالیات-16-درصدی-شامل-کدام-کالاها-می-شود",
+      "source_published_at": "2026-12-30T14:27:37+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "687b447461e1fe5ccef62f5272af1b72dd81ebedfbab91ee0c63a20d05d564ef",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217449/نخست-وزیر-فرانسه-با-موجی-بی-سابقه-از-حملات-سایبری-مواجه-هستیم",
+      "source_published_at": "2026-12-30T14:25:24+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "86ca75b6ce4f8497158cf925f819d026c6a321dc2b1ed11c960923b306011e37",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217448/مخابرات-تکذیب-کرد-افزایش-مجدد-تعرفه-اینترنت-همراه-صحت-ندارد",
+      "source_published_at": "2026-12-30T14:19:07+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "409043a4963e88cdf682a7c64d0b58e46e54c2a4368cd12831368faed81f3437",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217446/حضور-آرین-دیزل-با-دو-محصول-در-نمایشگاه-بین-المللی-قیر-سیمان-و-آسفالت",
+      "source_published_at": "2026-12-30T14:16:06+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "ca177bcb9c41a3fb441de932b52f91d98078d9ab2cf63a5df9046b6c81cd01b4",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217447/محمدصادق-کریمی-سرپرست-معاونت-برنامه-ریزی-راهبردی-و-سرمایه-گذاری-تاپیکو-شد",
+      "source_published_at": "2026-12-30T14:15:38+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "7ddb4aa26bf8df1ab13402e8a99cb2e78df30967279ea4afb7563e4581f799cd",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217445/نتانیاهو-هرگز-با-ترامپ-درباره-تهدید-کوبا-گفتگویی-نداشتم",
+      "source_published_at": "2026-12-30T14:03:04+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "e2f3a85a0f372f105d3d9af667834a4955b151119bc1133258b5a5be19cf58d0",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217443/وضعیت-عجیب-یک-خیابان-در-آذربایجان-شرقی-پس-از-ترکیدن-لوله-آب",
+      "source_published_at": "2026-12-30T14:00:30+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "60657691d2871a6f264245f26618851ff7500a487116c8b8dfcf89db7f3825f3",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217444/تبادل-700-اسیر-نظامی-میان-روسیه-و-اوکراین",
+      "source_published_at": "2026-12-30T13:59:16+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "70e93ed7a6c5094993176bcf586924a27b66ce27487a65298df6b1c48bba147e",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217441/نوجوان-ایرانی-برگزیده-مسابقه-بین-المللی-نقاشی-شهر-صلح-آمیز-ژاپن",
+      "source_published_at": "2026-12-30T13:58:17+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "44a20655561959771c04503549a4d168c1ca2d8b689facf527a8b742f3b8e334",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217433/خشن-ترین-و-تماشایی-ترین-تکل-های-تاریخ-فوتبال-وقتی-مدافعان-بی-رحم-می-شوند",
+      "source_published_at": "2026-12-30T13:57:49+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "6f55875b6969a50e176692c5808951bcf5576d545a22b39ea982a16b03616e40",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217442/توافق-ایران-و-پاکستان-برای-مدیریت-منابع-آب",
+      "source_published_at": "2026-12-30T13:56:28+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "a9615f344261c651d1882ff51e5ac522897f3c7ce06bbe7deb025433464904f7",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217440/کمک-فوری-برای-نجات-دو-مادر-سرطانی-که-نیاز-به-جراحی-دارند",
+      "source_published_at": "2026-12-30T13:53:25+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "df032d6dd6c605b4e5382a52e145e446f43e9101a4daacf446a252276ae3b285",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217439/نماینده-ولی-فقیه-در-سپاه-اهل-مذاکره-نیستیم-مگر-اینکه-رهبری-بگویند",
+      "source_published_at": "2026-12-30T13:47:01+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "d191ec3819f791044233a2187f18d6e0cd1b704efee5fc31f84b4449d6474630",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217438/گلایه-اژه-ای-از-تعزیرات-چرا-برای-گرانفروش-درخواست-عفو-می-دهید",
+      "source_published_at": "2026-12-30T13:42:38+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "6c79581dab9ca93b2e84070bee79d413f30c0fb171296af6496b28087e0d1529",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217437/شنیده-شدن-صدای-انفجار-در-قشم",
+      "source_published_at": "2026-12-30T13:33:57+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "1c4b93a435b70b364aac74cb03325023359cd300373c762c680dfc3c7a7220ce",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217436/فرمانده-کل-سپاه-دشمن-راهی-جز-پذیرش-شکست-ندارد",
+      "source_published_at": "2026-12-30T13:29:22+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "919c6df0f83f9ccb0405a34fdd48d07f52e9ccc21e0b022f378f321a74c8c09f",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217435/النجباء-همچنان-بخشی-جدایی-ناپذیر-از-محور-مقاومت-به-رهبری-ولایت-فقیه-خواهیم-بود",
+      "source_published_at": "2026-12-30T13:27:05+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "26d0ccfd6eee16d6c6f8f427bed67c340da4dbc673358dff13dbad96418eaadf",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217434/145-میلیون-تومان-بودجه-برای-هر-یک-دقیقه-صدا-و-سیما",
+      "source_published_at": "2026-12-30T13:19:01+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "d8dc41f3d84203acaafc035d9d4ed633fb6f4d36b2cb1cadcf2ff01039479026",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217432/6-هزار-پروژه-ملی-نیمه-تمام-در-کشور",
+      "source_published_at": "2026-12-30T13:09:49+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "f61770129c9f481e4f0b02518df799763fce63c5121d4ac385310ccb5192dfb7",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217431/وزارت-اطلاعات-انهدام-4-هسته-عملیاتی-گروهک-تروریستی-در-جنوب-شرق",
+      "source_published_at": "2026-12-30T13:07:37+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "33d878ae2f7a704f82d28f71fa055758000fce77ff94d9a3975b8c9a339ab275",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217420/مسواک-هوشمند-نانووان-تمیز-کردن-دندان-ها-در-تنها-5-ثانیه-فیلم-و-عکس",
+      "source_published_at": "2026-12-30T13:05:16+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "91d7ee6b9719f321f8792b740f297574597c7c01f88ecd475d91a7ef6835de33",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217429/تصویری-از-بازیگر-معروف-لیسانسه-ها-در-عروسی-دخترش",
+      "source_published_at": "2026-12-30T13:02:31+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "c2c3c228d216f44eed6e2e9c2dce5668e2721abe6449f837040f812a37fdcf2d",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217430/بررسی-ظرفیت-ها-و-نیازهای-مراکز-درمان-اعتیاد-در-سفر-نماینده-رئیس-جمهور-به-کرمانشاه",
+      "source_published_at": "2026-12-30T12:59:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "28e01eb32d2e262050dc4fb7f9366dda6bf69b9632d00ce24ae75111de7f8c0b",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217428/حمله-مسلحانه-هواداران-در-لیگ-سومالی-مسابقه-فوتبال-متوقف-شد",
+      "source_published_at": "2026-12-30T12:50:31+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "d112e766474315a579272782125c6d995d1e462c0e856facb7c7538950e2d1ba",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217416/ستارگان-سینمایی-که-در-سال-2026-فوت-کردند-عکس",
+      "source_published_at": "2026-12-30T12:44:59+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "769856bfb879a4b49866215bc433df5f76d869c33e146d986c62cc3fb65ae010",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217425/به-تخت-نشستن-پسر-11-ساله-به-عنوان-عالی-ترین-رهبر-معنوی-بوداییان-مغولستان-عکس",
+      "source_published_at": "2026-12-30T12:43:34+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "e78a0ef07df6956b801fe9d7904de84d7ae01f1420449238b55427005f6e64fa",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217424/تصاویر-جدید-از-روماریو-مهاجم-افسانه-ای-برزیل-در-60-سالگی",
+      "source_published_at": "2026-12-30T12:39:12+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "006f2564a4d6f8f2c18427fce0eddb9a758fe8b0cb9a8b20c504a6f93f568553",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217427/پیام-پاپ-به-واشنگتن-و-هاوانا-گفت-وگو-کنید",
+      "source_published_at": "2026-12-30T12:34:20+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "9e9929f8d100be8e8e2660ddd7ad76c6fa8824e07ea164895541922397ef1e29",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217418/کوبا-واقعا-فقیر-است",
+      "source_published_at": "2026-12-30T12:22:49+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "7caed1945391389b4c98856e95b363466ee2b73e6aef3633e2904b61fcb53486",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217409/آتش-زدن-عکس-رئیس-امارات-در-تهران-عکس",
+      "source_published_at": "2026-12-30T11:51:03+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "3429d57449d8d47fd05e5b888424c5cad6bb81740d8eccbb237a6a48309b61d9",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217408/مشاور-قالیباف-مرعشی-و-ویتکاف-ملاقات-کردند",
+      "source_published_at": "2026-12-30T11:43:12+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "bbdafcedecf9265b2c736ad8bab774f4fea0dee2830a53c38a40a6c998aff6e7",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217405/داروی-30-سنتی-3-دلار-پشت-پرده-گرانی-دارو-در-ایران-چیست",
+      "source_published_at": "2026-12-30T11:24:41+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "711e109271e16c6e4af860d82db5fe283354bcea23a1cf467a2c16e5fbc581da",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217404/تماشای-معماری-و-نور-در-آستانه-سال-نو-میدان-کاخ-سن-پترزبورگ-از-نمایی-متفاوت",
+      "source_published_at": "2026-12-30T11:20:22+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "35c62a5b7816ba65e38e7d927c676b6c16656d76a13ee530c34bfb8ba1c54259",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217402/زیبایی-ببینیم-تبدیل-معدن-سنگ-متروکه-به-کتابخانه-و-کافه",
+      "source_published_at": "2026-12-30T11:09:21+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "81507643e1fd6185ee9d093beb57eb38bc9701c43f95946000c4383b8bfe50a7",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217403/نخستین-نمایشگاه-ملی-خانواده-در-مصلای-تهران-برگزار-می-شود-گردهمایی-کالاها-و-خدمات-مورد-نیاز-خانواده-ها-زیر-یک-سقف",
+      "source_published_at": "2026-12-30T11:06:26+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "95d00a780e1fbea229b4d23ac030c38d0a8d25e93cd5b637e725a241e7a49d36",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217400/فناوری-همراه-اول-در-خدمت-کاهش-تصادفات-جاده-ای",
+      "source_published_at": "2026-12-30T11:01:48+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "bc35b38275b10b879fc9e0ce534f72a4b8f04292b5a3cbddcacabb6137b63b5c",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217399/راجر-واترز-دست-از-سر-کوبا-بردارید-این-ملت-از-1959-روحیه-مقاومت-دارد",
+      "source_published_at": "2026-12-30T10:56:20+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "a1f48c740ced32e690cf56df6cc2bb0c281931f7e74fde7477ca110c3a9136c9",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217398/آمار-نگران-کننده-از-خشونت-در-خانواده-قربانیان-اصلی-خشونت-خانگی-چه-کسانی-هستند",
+      "source_published_at": "2026-12-30T10:55:15+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "52bbed67e0181da1b26a481dd96b48722630a55e5c398db21157cf516f8c731b",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217397/رضا-عطاران-درباره-سانسور-من-به-مرحله-سر-شدن-رسیده-ام",
+      "source_published_at": "2026-12-30T10:53:31+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "dadfb5adba8091682f01979a0b8d3a1a2ae99b37ad16ffa592c1c844ebb29990",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217396/زن-جوان-در-ساری-همسر-و-هووی-خود-را-به-قتل-رساند",
+      "source_published_at": "2026-12-30T10:47:33+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "1d239a6dae4f0d8d2a4786f3714f6434c0a8ddfd6578a423fc37d43af748ca98",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217395/چری-آریزو-7-سدان-ارزان-چینی-با-طراحی-الهام-گرفته-از-آئودی-a5-معرفی-شد-عکس",
+      "source_published_at": "2026-12-30T10:46:19+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "dd8b46cd1665497d1dc5d76008458de33da85a886c5b0d301ac78de6da6430ff",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217394/تغییر-الگوی-زندگی-در-ایران-7-5-میلیون-مرد-و-6-9-میلیون-زن-ازدواج-نکرده",
+      "source_published_at": "2026-12-30T10:23:09+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "a108db3354b139d99fafbb42b5e35a6deea034a49150fcc0e7e78e79da8e85a1",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217392/کامیون-های-معدنی-خودران-بدون-کابین-راننده-سوژه-رسانه-های-بین-المللی-شدند",
+      "source_published_at": "2026-12-30T10:21:17+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "9c6e85fd68448b39cec56bbac647116cb4b84d266e6697b48f0734ef7d3139eb",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217391/اعضای-باند-گوشی-قاپی-در-تهران-به-دام-افتادند",
+      "source_published_at": "2026-12-30T10:10:04+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "11d1f5ce96af17b42dcfba3a05187d82716894607cdbcb700f1740b91e4ff4bf",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217390/مسئولیت-قانونی-بهزیستی-در-پرونده-قتل-باران-صادقی-و-ضرورت-ورود-مرجع-قضایی",
+      "source_published_at": "2026-12-30T10:03:28+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "d136e836a9e4c99b4b874dd2c01ed67343805fa50d20170c91f469e6a89d678d",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217389/آتش-سوزی-گسترده-در-شرکت-تولیدی-امیرکلا",
+      "source_published_at": "2026-12-30T09:57:52+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "4dc9e7f71f493cefbe3144428099372f7b1d0c823b8374fb6d9565f828a5674f",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217387/گزارش-افشاگرانه-نیویورک-تایمز-از-جنگ-عجولانه-فاجعه-بار-ترامپ-و-نتانیاهو-علیه-ایران",
+      "source_published_at": "2026-12-30T09:50:28+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "16559310fde4287bddc2f6417c639d2036af7865e45e723031819de13d01bd18",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217015/پوسترهای-کاربردی-بسته-بندی-و-بردن-مازاد-غذا-در-رستوران",
+      "source_published_at": "2026-12-30T09:40:10+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "60c69baf931ebd8c9a372f8317e4bc3dda6c1165da32de740a619b1551ea2303",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217386/پایان-30-ساعت-دلهره-نوجوان-نهبندانی-به-آغوش-خانواده-بازگشت",
+      "source_published_at": "2026-12-30T09:30:41+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "5157fb5e9882f68bf08173a99d01a5fc7376ac5e77dcf04e04f1289aedefbd08",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217384/خطرناک-ترین-بازیگران-اینترنت-در-سال-2026-از-مدیران-هوش-مصنوعی-تا-هکرهای-ایرانی",
+      "source_published_at": "2026-12-30T09:26:47+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "a1a8018c8cb7a32f0552e6b9f0efdd1f22c67a0ae8072bce33ef0b417c8a54d8",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217381/آواتر-t09-شاسی-بلند-6-نفره-چانگان-معرفی-شد-تصاویر",
+      "source_published_at": "2026-12-30T09:25:06+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "dbb1257683ae19f540e881dd05a5ec2f985352d7f4f1eb80c845a583d8754ef8",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217383/انتشار-تصویر-جعلی-دیدار-مرعشی-و-ویتکاف-عکس",
+      "source_published_at": "2026-12-30T09:23:06+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "0d9f5736ca13c0002ad4a03ae1bb323d809c305735a2a71baa1ea1fbafc1ec22",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217382/میان-بر-پنهان-در-اقیانوس-اطلس-آب-های-جنوبگان-چگونه-از-مسیری-غیرمنتظره-بالا-می-آیند",
+      "source_published_at": "2026-12-30T09:22:08+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "512d4ad0e9a9c2b6960bd4327791da5616c37a45500c57c303a876ab3d90a76a",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217378/هوش-مصنوعی-در-برابر-اصرار-بیمار-تسلیم-می-شود-خطری-تازه-در-مشاوره-پزشکی",
+      "source_published_at": "2026-12-30T09:18:39+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "65d6af62874d0d1d5ce3a3435050dddc9a6ea964e97f2076c99bf2cd9ac08a94",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217380/دستمزد-سردار-آزمون-لو-رفت",
+      "source_published_at": "2026-12-30T09:15:40+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "19911a73b7dcda9d1f18fb9cea2c8f5b905a8f5dfce71680caba7ecf885aa83e",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217263/داستان-حمید-56-ساله-و-چایی-که-به-آخر-نرسید",
+      "source_published_at": "2026-12-30T09:12:55+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "002c6415bdaea11349032919de9a86e4c3c31a5db2850f5225f928cedfddf7f4",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211639/%D9%85%D9%87%D9%85%D8%AA%D8%B1%DB%8C%D9%86-%D8%AF%D8%B1%D8%B3-%DB%B9-%D8%AF%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%86%D8%B3%D9%84-%D8%AC%D9%88%D8%A7%D9%86-%D8%A8%D8%B5%DB%8C%D8%B1%D8%AA-%D9%88-%D8%A7%DB%8C%D8%B3%D8%AA%D8%A7%D8%AF%DA%AF%DB%8C-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%D9%88%D9%84%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B3%D8%AA-%D9%81%DB%8C%D9%84%D9%85",
+      "source_published_at": "2026-12-30T19:08:14+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "4ddccf7ff78b609300c60f2a6c6c2822b807148cc895e5d5136c11d945778dd8",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211638/%D8%AD%D9%85%D8%A7%D8%B3%D9%87-%DB%B9-%D8%AF%DB%8C-%D8%AA%D8%AC%D9%84%DB%8C-%D8%A8%D8%B5%DB%8C%D8%B1%D8%AA-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D9%88-%D9%85%DB%8C%D8%AB%D8%A7%D9%82-%D9%85%D8%A7%D9%86%D8%AF%DA%AF%D8%A7%D8%B1-%D8%A8%D8%A7-%D9%88%D9%84%D8%A7%DB%8C%D8%AA-%D8%A7%D8%B3%D8%AA-%D9%81%DB%8C%D9%84%D9%85",
+      "source_published_at": "2026-12-30T19:04:11+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "883c85b022dc4e988a787c690473fea676bd02b1de89263fafb454c9021bd522",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211637/%D8%B9%D8%B1%D8%A7%D9%82%DA%86%DB%8C-%D9%85%DB%8C%D9%86%D8%A7%D8%A8-%D8%B1%D8%A7-%D8%B2%D8%AF%D9%86%D8%AF-%D8%AA%D8%A7-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%B3%D9%84%DB%8C%D9%85-%D8%B4%D9%88%D8%AF",
+      "source_published_at": "2026-12-30T18:39:12+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "e5e0170c3efe22d1278dc059d4ced7918c9bf2d75eb57cbb46570c94cccc70ae",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211636/%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D8%A7%D9%86%D8%AC%D9%85%D9%86-%D9%85%D8%AF%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D8%B3%D8%A7%D9%86%D9%87%D9%87%D8%A7%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DB%8C-%D8%A7%D8%B2-%D9%BE%D8%AF%D8%B1%D8%A7%D9%85-%D9%BE%D8%A7%DA%A9-%D8%A2%DB%8C%DB%8C%D9%86",
+      "source_published_at": "2026-12-30T18:29:11+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "18a9479b6f2a71329287d14431c26d8077230ad7842ebfabf41146ecd6ae2e0b",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211635/%D8%B2%D9%85%D8%A7%D9%86-%D8%AA%D9%88%D8%AF%DB%8C%D8%B9-%D9%88-%D9%85%D8%B9%D8%A7%D8%B1%D9%81%D9%87-%D9%85%D8%AF%DB%8C%D8%B1%D8%B9%D8%A7%D9%85%D9%84-%D9%87%D9%84%D8%AF%DB%8C%D9%86%DA%AF-%D8%AE%D9%84%DB%8C%D8%AC-%D9%81%D8%A7%D8%B1%D8%B3",
+      "source_published_at": "2026-12-30T18:21:32+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "f4dd8589a7675d9c5a8193f873d39d0946e736f78126801a221291c11747c231",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211634/%D8%B9%DA%A9%D8%B3-%D9%BE%D8%AF%DB%8C%D8%AF%D9%87-%D9%86%D8%A7%D8%AF%D8%B1-%D9%88-%D8%AA%D9%85%D8%A7%D8%B4%D8%A7%DB%8C%DB%8C-%D8%A7%D8%A8%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D8%B1%D9%88%D8%A7%D8%B1%DB%8C%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%A2%D8%B3%D9%85%D8%A7%D9%86-%D8%A7%D8%B3%D9%84%D9%88",
+      "source_published_at": "2026-12-30T18:12:15+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "2b0bb71aa8a2961188d9f368675330721ac1eb37b3e63c0fd9d54a5a993385d7",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211633/%D8%AA%D9%82%D8%AF%DB%8C%D9%85-%D9%81%D8%B1%D8%B4-%D8%AF%D8%B3%D8%AA%D8%A8%D8%A7%D9%81-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%A8%D8%A7-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1-%D8%AF%D8%A8%DB%8C%D8%B1%DA%A9%D9%84-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86-%D9%85%D9%84%D9%84",
+      "source_published_at": "2026-12-30T18:10:23+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "dbe013e6d53e4b817ecfdf4892d315bf297697b0fb6cd279ac8f4e3e336e64f6",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211632/%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D9%85%DB%8C%D9%86%D8%A7%D8%A8-%D8%B1%D8%A7-%D9%81%D8%B1%D8%A7%D9%85%D9%88%D8%B4-%D9%86%D8%AE%D9%88%D8%A7%D9%87%DB%8C%D9%85-%DA%A9%D8%B1%D8%AF",
+      "source_published_at": "2026-12-30T17:49:08+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "faf75d177e0498f003bd1a54c883e4f7fd974760498965633c5ecc97ba7add06",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211631/%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%DB%8C-%D8%B1%D9%88%D8%B2-%D9%86%D8%AE%D8%B3%D8%AA-%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A2%D8%B2%D8%A7%D8%AF-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AA%D8%B5%D8%A7%D9%88%DB%8C%D8%B1",
+      "source_published_at": "2026-12-30T17:48:18+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "5d5947e81d3527139eced79eba72d8acdf36d663c5c114c0c0254913c7014b7f",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211630/%D9%85%D8%AD%D9%88%D8%B1-%D8%AF%D9%85%D8%B4%D9%82-%D8%B1%D9%88%DB%8C-%D8%A2%D9%86%D8%AA%D9%86-%D8%B4%D8%A8%DA%A9%D9%87-%D8%AF%D9%88-%D8%B3%DB%8C%D9%85%D8%A7-%D9%85%DB%8C%D8%B1%D9%88%D8%AF",
+      "source_published_at": "2026-12-30T17:37:53+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "9ad55edf36825cf844d8695df681edaf44f5429324ea6547f1fe561ca775bfb8",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211629/%D8%B9%DA%A9%D8%B3-%D8%AB%D8%A8%D8%AA-%D8%B9%D8%B8%DB%8C%D9%85%D8%AA%D8%B1%DB%8C%D9%86-%D8%B9%DA%A9%D8%B3-%D8%AF%D8%B3%D8%AA%D9%87%D8%AC%D9%85%D8%B9%DB%8C-%D8%A8%D8%A7-%DA%A9%DB%8C%D9%85-%D8%AC%D9%88%D9%86%DA%AF-%D8%A7%D9%88%D9%86",
+      "source_published_at": "2026-12-30T17:31:51+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "97998089d62c14ddf5f0c871f2c5694d8ed582c549484e25dd909fa5fbd7695f",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211628/%D9%BE%D8%A7%D8%B3%D8%AE-%D8%B1%D9%86%D8%AC%D8%A8%D8%B1%D8%A7%D9%86-%D8%A8%D9%87-%D8%A7%D8%B8%D9%87%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B9%D8%AC%DB%8C%D8%A8-%D9%81%D9%88%D8%A7%D8%AF-%D8%A7%DB%8C%D8%B2%D8%AF%DB%8C",
+      "source_published_at": "2026-12-30T17:25:42+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "a6d5d7b83baf55bb25786560c1b30a5bb3dd184672d17890070c771ae32f604b",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211627/%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A7%D8%B2-%D8%B0%D8%AE%D8%A7%DB%8C%D8%B1-%D9%85%D9%88%D8%B4%DA%A9%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+      "source_published_at": "2026-12-30T17:15:08+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "1ac5dd93f6d11f3d59801cc2c50d285f578d4eae89ab45b655ca08ab5341a2df",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211626/%D8%B3%D8%B1%D9%86%DA%AF%D9%88%D9%86%DB%8C-%D9%BE%D9%87%D9%BE%D8%A7%D8%AF-%D8%AA%D8%B1%DA%A9%DB%8C%D9%87%D8%A7%DB%8C-%D8%AF%D8%B1-%D8%A2%D8%B3%D9%85%D8%A7%D9%86-%D8%B5%D8%B9%D8%AF%D9%87",
+      "source_published_at": "2026-12-30T16:58:58+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "e193b5294d3735c310c0ca679a9d62450a793f8296e5e6b6c161119c09d31bd9",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211624/%D8%AA%D9%85%D8%A7%D8%B3-%D8%AA%D9%84%D9%81%D9%86%DB%8C-%D9%85%D8%AD%D8%B1%D9%85%D8%A7%D9%86%D9%87-%D9%BE%D9%88%D8%AA%DB%8C%D9%86-%D8%A8%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%DA%A9%D9%88%D8%A8%D8%A7",
+      "source_published_at": "2026-12-30T16:53:22+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "0a0096074b08ccfbc8058aceddff5af295fec1a5f25b7454faf6803e6b745355",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211625/%D9%88%DB%8C%D8%AF%DB%8C%D9%88%D9%87%D8%A7%DB%8C-%D8%AA%DA%A9%D8%A7%D9%86-%D8%AF%D9%87%D9%86%D8%AF%D9%87-%D8%A7%D8%B2-%D9%85%D8%AF%D9%84-%D9%86%D9%81%D9%88%D8%B0-%D8%B9%D9%84%DB%8C-%D8%B9%D9%84%DB%8C%D8%B2%D8%A7%D8%AF%D9%87-%D9%88-%D8%AE%D8%B4%D9%85%D8%B4-%D8%A7%D8%B2-%D9%84%D9%88-%D8%B1%D9%81%D8%AA%D9%86",
+      "source_published_at": "2026-12-30T16:52:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "598304add6f77ae3f8261651d762cd3b5041a960d8ff7e719ab9feea87493c96",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211623/%D8%A8%D8%A7%D8%B2%D8%AF%DB%8C%D8%AF-%D8%A8%D8%A7%D8%B2%D8%B1%D8%B3-%DA%A9%D9%84-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D8%B2-%D8%A7%D9%86%D8%A8%D8%A7%D8%B1-%D9%86%D9%81%D8%AA-%D8%B4%D9%87%DB%8C%D8%AF-%D8%AA%D9%86%D8%AF%DA%AF%D9%88%DB%8C%D8%A7%D9%86-%D8%B2%D9%86%D8%AC%D8%A7%D9%86",
+      "source_published_at": "2026-12-30T16:50:17+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "735493f6a280aa841a7e924fc70c8d75b97b37321df84d43008899cba488e770",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211621/%D9%88%D8%A7%DA%A9%D9%86%D8%B4-%DB%8C%D9%85%D9%86-%D8%A8%D9%87-%D8%A7%D8%AF%D8%B9%D8%A7%DB%8C-%D8%B4%D9%84%DB%8C%DA%A9-%D9%85%D9%88%D8%B4%DA%A9-%D8%A8%D9%87-%D8%B4%D9%87%D8%B1-%D8%AA%D8%B9%D8%B2",
+      "source_published_at": "2026-12-30T16:39:13+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "5c3b8d77d540e6a423843f82196003fa4d6d2b386880ea9c3f622c456cf98dba",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211620/%D8%B9%DA%A9%D8%B3-%DB%B2%DB%B0%DB%B2%DB%B6-%D8%B3%D8%A7%D9%84-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6%D8%A7%D8%AA-%D8%B3%D8%B1%D8%A7%D8%B3%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7",
+      "source_published_at": "2026-12-30T16:36:10+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "f90304f8015182beb1541fa37e7afbba3ba60884b93a7534d58a04251fbeee4d",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211619/%D8%AA%D9%82%D8%AF%DB%8C%D8%B1-%D9%BE%D8%B2%D8%B4%DA%A9%DB%8C%D8%A7%D9%86-%D8%A7%D8%B2-%D8%A7%D9%81%D8%AA%D8%AE%D8%A7%D8%B1%D8%A2%D9%81%D8%B1%DB%8C%D9%86%DB%8C-%D9%88%D8%B1%D8%B2%D8%B4%DA%A9%D8%A7%D8%B1%D8%A7%D9%86-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%86%D8%A7%DA%AF%D9%88%DB%8C%D8%A7",
+      "source_published_at": "2026-12-30T16:26:30+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "ece33f364fb6124038544c5499bd1b0ed26d5d8bd3f80ca3b90598bd596374f8",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211618/%D9%85%D8%A8%DB%8C%D9%86-%D8%B9%D8%B8%DB%8C%D9%85%DB%8C-%D9%81%DB%8C%D9%86%D8%A7%D9%84%DB%8C%D8%B3%D8%AA-%D8%B4%D8%AF-%D8%A8%D8%B1%D8%AF-%D9%85%D9%82%D8%AA%D8%AF%D8%B1%D8%A7%D9%86%D9%87-%DB%B7-%D8%A8%D8%B1-%D8%B5%D9%81%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%AD%D8%B1%DB%8C%D9%81-%D9%85%D8%A7%D8%B2%D9%86%D8%AF%D8%B1%D8%A7%D9%86%DB%8C-%D9%81%DB%8C%D9%84%D9%85",
+      "source_published_at": "2026-12-30T16:15:17+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "77e39f855dda58d38df3994a2838a868ccaf1229f9dac94ecfc950c3c894610b",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211617/%D8%B9%D8%A7%D8%B1%D9%81-%D9%85%D9%82%D8%A7%D8%A8%D9%84%D9%87-%D8%A8%D8%A7-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D9%88-%D8%B1%DA%98%DB%8C%D9%85-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84-%D8%AA%D8%A7%D8%B2%D9%87-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B4%D8%AF%D9%87-%D8%A7%D8%B3%D8%AA",
+      "source_published_at": "2026-12-30T16:12:35+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "f2c1007a517dacc3c711e223ee8377a6b0c2076eee1e62381aa59e7189d0a732",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211616/%DB%8C%DA%A9-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%AA%D8%A7-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D9%85%D8%A8%DB%8C%D9%86-%D8%B9%D8%B8%DB%8C%D9%85%DB%8C-%D8%A8%D8%A7%D9%82%DB%8C%D9%85%D8%A7%D9%86%D8%AF%D9%87-%D9%81%DB%8C%D9%84%D9%85",
+      "source_published_at": "2026-12-30T16:09:32+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "e7617d2e310cd91da032017ffdc1f33fd01f588890c307a23a7005609c3b6386",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211614/%D8%AF%D8%B1-%D8%AC%D9%86%DA%AF-%D8%A7%D8%AE%DB%8C%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D8%A6%D8%AA%D9%84%D8%A7%D9%81-%DB%B3%DB%B0-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A7%DB%8C%D8%B3%D8%AA%D8%A7%D8%AF%DB%8C%D9%85",
+      "source_published_at": "2026-12-30T16:02:20+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "0d4f5b3105da91512d71d3d836cdd6040219f3e7612c8034b7cb00f012f36299",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211613/%D8%B9%DA%A9%D8%B3-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%DA%AF%D8%B1%D8%A7%D9%85%DB%8C%D8%AF%D8%A7%D8%B4%D8%AA-%D8%AD%D9%85%D8%A7%D8%B3%D9%87-%DB%B9-%D8%AF%DB%8C",
+      "source_published_at": "2026-12-30T15:52:49+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "df87b73e27b2c19dd983977a792ffc428ede3f3041654b52af130589bf4940e7",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211611/%D8%B3%D9%87-%D8%AA%D9%88%D9%86%D9%84-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%A7%D9%85%D8%B4%D8%A8-%D9%85%D8%B3%D8%AF%D9%88%D8%AF-%D9%85%DB%8C%D8%B4%D9%88%D8%AF",
+      "source_published_at": "2026-12-30T15:44:32+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "d9dcc493d7f9cf11c83db5ee1cacca13b6a3edd6b02b31754f55674da90b88e8",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211610/%D9%BE%DB%8C%D8%B4%D9%86%D9%87%D8%A7%D8%AF-%D9%86%D8%AC%D9%88%D9%85%DB%8C-%D8%A8%D8%A7%D8%B4%DA%AF%D8%A7%D9%87-%D9%82%D8%B7%D8%B1%DB%8C-%D8%A8%D9%87-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "source_published_at": "2026-12-30T15:33:46+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "f3b3c986c51e04cd0af2d87b2fd0f32928c68c65544e82efe8d1e0396b963bdc",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211608/%D8%B9%DA%A9%D8%B3-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B7%D8%B1%D8%AD-%D8%A7%D8%AD%DB%8C%D8%A7%DB%8C-%D8%B1%D9%88%D8%AF%D8%AE%D8%A7%D9%86%D9%87-%D8%A8%D8%A7%D9%84%DB%8C%D9%82%D9%84%D9%88%DA%86%D8%A7%DB%8C-%D8%A7%D8%B1%D8%AF%D8%A8%DB%8C%D9%84",
+      "source_published_at": "2026-12-30T15:31:04+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "cfb31657bc01d1f1d4f722298c6373286a81bee589d613594f44efb753713f1f",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211607/%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%DB%B7%DB%B0%DB%B0-%D8%A7%D8%B3%DB%8C%D8%B1-%D9%86%D8%B8%D8%A7%D9%85%DB%8C-%D9%85%DB%8C%D8%A7%D9%86-%D8%B1%D9%88%D8%B3%DB%8C%D9%87-%D9%88-%D8%A7%D9%88%DA%A9%D8%B1%D8%A7%DB%8C%D9%86",
+      "source_published_at": "2026-12-30T15:22:28+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "882fe689d4e6ec7458a0cdd38d691b3098f39f3b37eb140bd0f4541eb1cc244b",
+      "source": "تابناک",
+      "source_url": "https://tabnak.ir/fa/news/4211609/%D9%BE%D8%A7%D8%B3%D8%AE-%D8%AF%D9%86%D8%AF%D8%A7%D9%86-%D8%B4%DA%A9%D9%86-%D8%A7%D8%A8%D9%88%D8%B7%D8%A7%D9%84%D8%A8-%D8%AD%D8%B3%DB%8C%D9%86%DB%8C-%D8%A8%D9%87-%D9%85%D8%AC%D8%B1%DB%8C-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86%DB%8C",
+      "source_published_at": "2026-12-30T15:22:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "6692b3d9f4d30dde243a0ad36e53a8f8ba10c4309905393ebc8108601f382e2c",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320632",
+      "source_published_at": "2026-12-30T19:02:22+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "592e39c531971f9f20e5378e056373cf7de24224d10cd79aa8a6dc690a938b92",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320805",
+      "source_published_at": "2026-12-30T19:00:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "26bc00cc8bad952f13e7f29d92db4e8a930a354b60221f929287b3310e62577e",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320942",
+      "source_published_at": "2026-12-30T18:57:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "6a4de07aa6deac3d8dce6c5b2a349b7d9b2156fc2c9f3359f7118360f9ac371a",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320575",
+      "source_published_at": "2026-12-30T18:54:05+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "2ab256368e8f6ced2cd28a4ed61ac4afb96990b5aa916c93ab785bc42c6b890b",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320871",
+      "source_published_at": "2026-12-30T18:45:54+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "dde16ce06bac41fcd075e103c69e2369ae2550987b303b437bc4654cc2c39a92",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320573",
+      "source_published_at": "2026-12-30T18:36:31+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "a3a330299f3a0e7c5c976ccdd86f49861edb8980b77695727dbbf2364ee14fca",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320950",
+      "source_published_at": "2026-12-30T18:36:03+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "155f544d071419a983049ded238d0656da65e1dc81bddf86c0270d20a4d63206",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320923",
+      "source_published_at": "2026-12-30T18:30:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "b7e6a0a1e644d9e1bed0a5882e7b6921f281c068a751788d45896e5cd696ce83",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320878",
+      "source_published_at": "2026-12-30T18:30:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "96e0f7e8ccd435d05a7994d202526823e70e412cc758b5b5b008655e9f217c62",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320731",
+      "source_published_at": "2026-12-30T18:30:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "4deea025cc55e9f03ae54b59b14665d67629ae158af268282c6369a617068252",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320571",
+      "source_published_at": "2026-12-30T18:17:53+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "2c96f996c239bcecda54ae359e0f8b5c2bad036bb42f435d6556266da66bc217",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320532",
+      "source_published_at": "2026-12-30T18:15:07+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "87f553e92056bcab86ae8cba9ff0f7c25454150400bfaa67d67739c981349042",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320437",
+      "source_published_at": "2026-12-30T18:14:04+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "7f472c56d1b8152ac8916565c894f32a3956fd57262a375ec5a8979fd3895b4d",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320944",
+      "source_published_at": "2026-12-30T18:13:49+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "18d1213a70c6703607394283e0f8e7a41564b3d311f99dcc1f9bc6d9a5ee5392",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320688",
+      "source_published_at": "2026-12-30T18:11:21+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "81f9c529fa5ff36d1896307f22bef4d688972479080063b7470d6c3488c342a2",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320914",
+      "source_published_at": "2026-12-30T18:08:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "caebe19b37e8e57450adf295fa833d3dc1f0096d90bc13e8502ddcdaeb8c6f7e",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320940",
+      "source_published_at": "2026-12-30T18:02:42+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "bdefe95e7b7bc63dfe183b925eb53d7018bf9432ba98a58b7ca1f4836b32b6d6",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320903",
+      "source_published_at": "2026-12-30T18:00:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "e123a3f00f383c289178473815c78384c97e577ea26bd18b9136cb844addf4eb",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320941",
+      "source_published_at": "2026-12-30T17:51:22+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "202583630b11d2703802253b834f4f2739168fc3cb6efd56ec5c6681aa761510",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320673",
+      "source_published_at": "2026-12-30T17:51:21+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "f9e16d443fbd8756a53ce99e7e7d06a46434d14d4ee52eb92d9e9ffe4bfd4f66",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320938",
+      "source_published_at": "2026-12-30T17:37:18+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "a26f91357860041bde9ee0707fe3354ef1a44ba58439d79e7a2362f6c783b771",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320881",
+      "source_published_at": "2026-12-30T17:33:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "f02d3d191cd45e303c345f19b0c8dc696bbbf39b33f45060052213e6023d1fb6",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320642",
+      "source_published_at": "2026-12-30T17:31:01+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "f3d538931bdd191d7c8cfb4a2fff8193e101f7c0d867f8895d6921592ed5f143",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320830",
+      "source_published_at": "2026-12-30T17:30:36+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "d62a59bb0e3fd84774669d6fc911e29e594592c43476f620c426d901bb374910",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320869",
+      "source_published_at": "2026-12-30T17:30:28+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "00d2a516a9c0e704ed590bdf5feb5cb015add2656558bb7274cbc54b3eccac73",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320934",
+      "source_published_at": "2026-12-30T17:15:25+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "2ff13ef0d7c51fda8b07a75f77f5984bee05b3849b740349649382928053b89e",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320528",
+      "source_published_at": "2026-12-30T17:13:39+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "e5cd4b4119df69e1129c35779cad5e82e2807b78af21e75c0db35cf4fd0946f7",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320627",
+      "source_published_at": "2026-12-30T17:10:20+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "8d11c4e16489b3bf0b172e60e703d3a31268ad20df23692e005dbadfe7a6bf94",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320933",
+      "source_published_at": "2026-12-30T17:09:24+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    },
+    {
+      "id": "9cbbae50bc05d097cded824508be3bd46f10a98cc36a0108109a81a600f1569a",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2320896",
+      "source_published_at": "2026-12-30T17:03:00+00:00",
+      "first_seen_at": "2026-12-30T19:10:42+00:00"
+    }
+  ],
   "errors": []
 }
