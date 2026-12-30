@@ -1,0 +1,29 @@
+{
+  "description": "فیدهای عمومی RSS/Atom. استفاده باید مطابق شرایط ناشر باشد.",
+  "feeds": [
+    {
+      "name": "ایرنا",
+      "url": "https://www.irna.ir/rss"
+    },
+    {
+      "name": "ایسنا",
+      "url": "https://www.isna.ir/rss"
+    },
+    {
+      "name": "خبرگزاری مهر",
+      "url": "https://www.mehrnews.com/rss"
+    },
+    {
+      "name": "عصر ایران",
+      "url": "https://www.asriran.com/fa/rss/allnews"
+    },
+    {
+      "name": "تابناک",
+      "url": "https://www.tabnak.ir/fa/rss/allnews"
+    },
+    {
+      "name": "خبرآنلاین",
+      "url": "https://www.khabaronline.ir/rss"
+    }
+  ]
+}
