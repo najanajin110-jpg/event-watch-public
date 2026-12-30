@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Collect source-level metadata from public HTTPS RSS/Atom feeds only."""
+"""Collect minimal public RSS metadata and assign broad, non-operational topic labels."""
 from __future__ import annotations
 import datetime as dt
 import hashlib
 import json
+import re
 import urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
@@ -14,7 +15,7 @@ CONFIG = ROOT / "monitor" / "feeds.json"
 OUT = ROOT / "data" / "feed_discoveries.json"
 MAX_BYTES = 2_000_000
 TIMEOUT = 20
-HEADERS = {"User-Agent": "EventWatchPublic/1.0 (+public RSS metadata monitor)"}
+HEADERS = {"User-Agent": "EventWatchPublic/1.1 (+public RSS metadata monitor)"}
 
 def now():
     return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
@@ -27,6 +28,20 @@ def child_text(node, names):
         if lname(child.tag) in names and child.text:
             return child.text.strip()
     return ""
+
+def normalize(value):
+    return re.sub(r"\s+", " ", value or "").strip().lower()
+
+def broad_topic(title):
+    """Classify only broad editorial subject; never detect calls or retain their details."""
+    t = normalize(title)
+    if any(k in t for k in ("اعتراض", "تجمع", "راهپیمایی", "حقوق شهروندی", "آزادی بیان")):
+        return "گزارش‌های مدنی و حقوق شهروندی"
+    if any(k in t for k in ("کارگر", "بازنشسته", "معیشت", "دستمزد", "دانشجو", "مطالبات اجتماعی")):
+        return "مطالبات و مسائل اجتماعی"
+    if any(k in t for k in ("وزارت", "استاندار", "سخنگو", "دولت", "قوه قضاییه", "فرمانده", "مسئولان")):
+        return "واکنش‌ها و مواضع رسمی"
+    return "سایر موضوعات"
 
 def parse_date(value):
     if not value:
@@ -80,12 +95,14 @@ def main():
                     continue
                 key = hashlib.sha256((name + "|" + link).encode("utf-8")).hexdigest()
                 if key not in records:
+                    title = child_text(node, {"title"})
                     records[key] = {
                         "id": key,
                         "source": name,
                         "source_url": link,
                         "source_published_at": parse_date(child_text(node, {"pubdate", "published", "updated", "date"})),
-                        "first_seen_at": run_at
+                        "first_seen_at": run_at,
+                        "topic": broad_topic(title)
                     }
         except Exception as exc:
             errors.append({"source": name, "error": str(exc)[:200]})
@@ -93,7 +110,7 @@ def main():
         "generated_at": run_at,
         "monitor_status": "active" if feeds else "waiting_for_feed_configuration",
         "feed_count": len(feeds),
-        "notice": "Only publisher name, article URL, publisher-provided publication date and first-seen timestamp are stored. No people, precise locations, gathering details or operational information are collected.",
+        "notice": "Only publisher, article URL, publisher-provided date, first-seen time and broad editorial topic are stored. No call-to-action detection, exact gathering time/place, people, coordinates, live positions or operational details are collected.",
         "items": sorted(records.values(), key=lambda x: x.get("first_seen_at", ""), reverse=True),
         "errors": errors
     }
