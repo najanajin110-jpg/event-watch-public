@@ -15,7 +15,7 @@ CONFIG = ROOT / "monitor" / "feeds.json"
 OUT = ROOT / "data" / "feed_discoveries.json"
 MAX_BYTES = 2_000_000
 TIMEOUT = 20
-HEADERS = {"User-Agent": "EventWatchPublic/1.1 (+public RSS metadata monitor)"}
+HEADERS = {"User-Agent": "EventWatchPublic/1.2 (+public RSS/Atom metadata monitor)"}
 
 def now():
     return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
@@ -110,7 +110,7 @@ def main():
         "generated_at": run_at,
         "monitor_status": "active" if feeds else "waiting_for_feed_configuration",
         "feed_count": len(feeds),
-        "notice": "Only publisher, article URL, publisher-provided date, first-seen time and broad editorial topic are stored. No call-to-action detection, exact gathering time/place, people, coordinates, live positions or operational details are collected.",
+        "notice": "Only public-feed source name, item URL, publisher-provided date, first-seen time and broad editorial topic are stored. No private groups, user identities, call-to-action extraction, exact gathering time/place, routes, coordinates, live positions or operational details are collected.",
         "items": sorted(records.values(), key=lambda x: x.get("first_seen_at", ""), reverse=True),
         "errors": errors
     }
