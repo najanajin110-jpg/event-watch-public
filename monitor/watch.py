@@ -70,7 +70,7 @@ def main():
     OUT.parent.mkdir(parents=True, exist_ok=True)
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"items": []}
     records = {x["id"]: x for x in old.get("items", []) if isinstance(x, dict) and x.get("id")}
-    run_at, errors = now(), []
+    run_at, errors, feed_status = now(), [], {}
     feeds = list(config.get("feeds", []))
     platform_config_path = ROOT / "monitor" / "platform_feeds.json"
     platform_config = json.loads(platform_config_path.read_text(encoding="utf-8")) if platform_config_path.exists() else {"feeds": []}
@@ -89,6 +89,7 @@ def main():
         if not name or not url.startswith("https://"):
             errors.append({"source": name or "unnamed", "error": "Only named HTTPS feeds are accepted"})
             continue
+        checked = {"checked_at": run_at, "status": "checking", "items_seen": 0, "new_items": 0}
         try:
             root = read_feed(url)
             for node in root.iter():
@@ -105,9 +106,11 @@ def main():
                     link = child_text(node, {"guid", "id"})
                 if not link.startswith("https://"):
                     continue
+                checked["items_seen"] += 1
                 key = hashlib.sha256((name + "|" + link).encode("utf-8")).hexdigest()
                 if key not in records:
                     title = child_text(node, {"title"})
+                    checked["new_items"] += 1
                     records[key] = {
                         "id": key,
                         "source": name,
@@ -118,15 +121,20 @@ def main():
                         **({"platform_id": feed["platform_id"]} if feed.get("platform_id") in allowed_platforms else {})
                     }
         except Exception as exc:
+            checked["status"] = "error"
+            checked["error"] = str(exc)[:200]
             errors.append({"source": name, "error": str(exc)[:200]})
         else:
+            checked["status"] = "ok"
             if feed.get("platform_id") in allowed_platforms:
                 platform_feed_counts[feed["platform_id"]] += 1
+        feed_status[name] = checked
     result = {
         "generated_at": run_at,
         "monitor_status": "active" if feeds else "waiting_for_feed_configuration",
         "feed_count": len(feeds),
         "platform_feed_counts": platform_feed_counts,
+        "feed_status": feed_status,
         "notice": "Only public-feed source name, item URL, publisher-provided date, first-seen time and broad editorial topic are stored. No private groups, user identities, call-to-action extraction, exact gathering time/place, routes, coordinates, live positions or operational details are collected.",
         "items": sorted(records.values(), key=lambda x: x.get("first_seen_at", ""), reverse=True),
         "errors": errors
