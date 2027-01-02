@@ -1,69 +1,1150 @@
 {
-  "generated_at": "2027-01-02T03:44:16+00:00",
+  "generated_at": "2027-01-02T10:53:48+00:00",
   "monitor_status": "active",
   "feed_count": 8,
   "platform_feed_counts": {
     "rubika": 0,
     "tiktok": 0,
-    "instagram": 0,
     "eitaa": 0,
+    "instagram": 0,
     "telegram": 0
   },
   "feed_status": {
     "ایرنا": {
-      "checked_at": "2027-01-02T03:44:16+00:00",
-      "status": "ok",
-      "items_seen": 30,
-      "new_items": 30
+      "checked_at": "2027-01-02T10:53:48+00:00",
+      "status": "error",
+      "items_seen": 0,
+      "new_items": 0,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     "ایسنا": {
-      "checked_at": "2027-01-02T03:44:16+00:00",
-      "status": "ok",
-      "items_seen": 30,
-      "new_items": 30
+      "checked_at": "2027-01-02T10:53:48+00:00",
+      "status": "error",
+      "items_seen": 0,
+      "new_items": 0,
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     "خبرگزاری مهر": {
-      "checked_at": "2027-01-02T03:44:16+00:00",
+      "checked_at": "2027-01-02T10:53:48+00:00",
       "status": "error",
       "items_seen": 0,
       "new_items": 0,
       "error": "<urlopen error timed out>"
     },
     "عصر ایران": {
-      "checked_at": "2027-01-02T03:44:16+00:00",
+      "checked_at": "2027-01-02T10:53:48+00:00",
+      "status": "ok",
+      "items_seen": 100,
+      "new_items": 100
+    },
+    "تابناک": {
+      "checked_at": "2027-01-02T10:53:48+00:00",
       "status": "error",
       "items_seen": 0,
       "new_items": 0,
-      "error": "<urlopen error timed out>"
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
-    "تابناک": {
-      "checked_at": "2027-01-02T03:44:16+00:00",
+    "خبرآنلاین": {
+      "checked_at": "2027-01-02T10:53:48+00:00",
       "status": "ok",
       "items_seen": 30,
       "new_items": 30
     },
-    "خبرآنلاین": {
-      "checked_at": "2027-01-02T03:44:16+00:00",
-      "status": "error",
-      "items_seen": 0,
-      "new_items": 0,
-      "error": "<urlopen error timed out>"
-    },
     "BBC فارسی": {
-      "checked_at": "2027-01-02T03:44:16+00:00",
+      "checked_at": "2027-01-02T10:53:48+00:00",
       "status": "ok",
       "items_seen": 29,
-      "new_items": 4
+      "new_items": 1
     },
     "دویچه‌وله فارسی": {
-      "checked_at": "2027-01-02T03:44:16+00:00",
+      "checked_at": "2027-01-02T10:53:48+00:00",
       "status": "ok",
-      "items_seen": 17,
-      "new_items": 1
+      "items_seen": 19,
+      "new_items": 4
     }
   },
   "notice": "Only public-feed source name, item URL, publisher-provided date, first-seen time and broad editorial topic are stored. No private groups, user identities, call-to-action extraction, exact gathering time/place, routes, coordinates, live positions or operational details are collected.",
   "items": [
+    {
+      "id": "cd637adc5e7a1bf6facd7f2dbf854973701d6830beccac66ed32bf3b9f2e51ee",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218020/جنگ-اردوی-تیم-فوتبال-امید-ایران-در-عراق-را-لغو-کرد",
+      "source_published_at": "2027-01-02T10:52:16+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "7731d96df61a74a740e042f309af04b54943a410a2bcc7e1b4ae5ca23666798d",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1182839/آموزش-زبان-انگلیسی-به-سبک-عصر-ایران-درس-صد-و-سی-و-هشت",
+      "source_published_at": "2027-01-02T10:46:41+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "3ee69580e7c88d5bcf69bf5cf91dae75d067fda19a9f1069e68658bc1effa621",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218018/واکنش-رسمی-باشگاه-استقلال-به-حملات-آمریکا-و-اسرائیل-به-ایران",
+      "source_published_at": "2027-01-02T10:45:37+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "c1294312e8064526a7e9f83ffbcde950abce4e07f75a315acb0c081bafde6361",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218017/اعلام-رسمی-جنگ-اسرائیل-علیه-عراق",
+      "source_published_at": "2027-01-02T10:44:57+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "3232154846e5b836a738e79c58d22f77e6392aa4f9c246700d353268e4b83030",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218015/جنگ-سوم-ایران-آمریکا-و-اسرائیل-تقابل-نظامی-یا-بازی-ترامپ-برای-فرار-از-فشار-کنگره",
+      "source_published_at": "2027-01-02T10:40:16+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "a64a00c132c4e99985370fb804b27feb6bd7071d132b75f94ad2512e6f78e509",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218016/وقتی-اینترنت-قطع-است-چطور-از-حال-خانواده-باخبر-شویم",
+      "source_published_at": "2027-01-02T10:39:26+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "3fc99fc775c0c473d81fd1b7f18a3fd00f578239e282dd9c5a9520dea626a5a4",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218014/روایت-اکسیوس-از-پشت-پرده-حمله-جدید-به-ایران-حمله-ابتدا-قرار-بود-در-31-دسامبر-انجام-شود",
+      "source_published_at": "2027-01-02T10:36:25+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "a039480f6622d6e4a2e88f5ee4c0e8e9bd6997872ca475b2e9794dbfe7d0d629",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218013/سازمان-پدافند-غیرعامل-ساکنان-کلان-شهرها-از-تردد-و-اقامت-غیرضروری-خودداری-کنند",
+      "source_published_at": "2027-01-02T10:33:46+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "1e15c3ce60d2c9bafe808789bac3f3cd8340f610ded13000b5799117131956b4",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218012/13-اقدام-ضروری-که-باید-در-زمان-جنگ-انجام-دهید",
+      "source_published_at": "2027-01-02T10:29:59+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "09f91efea58197e96c6129b36ff7443181ec51582bd9b863b92a3af13e895ac0",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218011/سید-محمد-خاتمی-ایرانیان-در-دفاع-از-وحدت-و-یکپارچگی-ایران-عزیز-هوشیار-و-اثر-گذار-باشند",
+      "source_published_at": "2027-01-02T10:22:49+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "84cfd51aac6c3ad6d4701419e19a5d93dd33e35a41948eec37e1526107ebf381",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218009/بازسازی-خط-آهن-تهران-مشهد-تا-ساعت-19-امروز-شنبه",
+      "source_published_at": "2027-01-02T10:14:20+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "b0b89537edc2b61f228683f7641503ab4c5e3c350952e8f55222368aa40f2529",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218008/تعطیلی-مسابقات-و-اردوی-تیم-های-ورزشی-تا-اطلاع-ثانوی",
+      "source_published_at": "2027-01-02T10:04:16+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "f2628312ae0aa3d74700ba8706928eec46d202bc078357b553a0f3c09f48d058",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218007/نقشه-گستردگی-حملات-به-ایران-در-ساعات-نخست-جنگ-159-نقطه-در-27-استان",
+      "source_published_at": "2027-01-02T09:59:23+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "92730617be3cbf8b21b2e4c5f9b6cff1104868cea8e6c7aae279e52226f4ad7d",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218006/نحوه-فعالیت-داروخانه-های-هلال-احمر-در-سراسر-کشور",
+      "source_published_at": "2027-01-02T09:52:33+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "aa4aa8b81a0ca43106d1de17be73531a2c225a1e409d0cb642aaf2e2f3272602",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218004/کنسرت-ها-لغو-شدند",
+      "source_published_at": "2027-01-02T09:34:40+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "31b5de5099c05b35222ec8c2f7996ed35f82bf14cedf16fb7762ac570f6a2b6a",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218003/پدافند-ارتش-انهدام-یک-فروند-پهپاد-هرمس-450-اسرائیل-در-اصفهان",
+      "source_published_at": "2027-01-02T09:31:38+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "3d2f852f88281a44cfd241ee7ef68e0b553b425f5db826bfc9aabee19fcca972",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217997/با-بهانه-ای-به-نام-اسناد-فاجعه-تل-آویو-آشنا-شوید-ترامپ-برای-حمله-به-ایران-به-آن-ها-استناد-کرد",
+      "source_published_at": "2027-01-02T09:30:03+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "812c29aa3182123f771ff8f0ed48858f9e348854046061ca13072d3fa4551179",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218002/نیروهای-پلیس-راهور-در-آماده-باش-100-درصدی-هستند-ترافیک-نیمه-سنگین-در-خروجی-های-تهران",
+      "source_published_at": "2027-01-02T09:24:15+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "fe4594688c0aa089ebc3c4183310c29e38138b5c629802313a12cd8d7b4bff42",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218001/چطور-با-کودکان-از-جنگ-حرف-بزنیم-تا-ترسشان-بیشتر-نشود",
+      "source_published_at": "2027-01-02T09:20:01+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "6330b90f15cfbc2f24493a1f82d0bf0a69208d2abde5dbd13dd4be44d0e04954",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217996/هدف-قرار-گرفتن-امدادگران-و-رسانه-ها-در-حمله-مجدد-به-کربلا",
+      "source_published_at": "2027-01-02T09:18:28+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "caaa496afe14e6b3e60200e3a1d5df6354104e8cb6671f9e306247cb895cfda2",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1218000/تهران-سرد-می-شود-بارش-پراکنده-برف-و-باران-از-دوشنبه-شب",
+      "source_published_at": "2027-01-02T09:16:15+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "4c3380b0ad36ade77dda102195fbbc8a9bee2bcdb7e945bb67a952a71e04749f",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217999/تاکنون-به-کدام-شهر-ها-حمله-شده-است",
+      "source_published_at": "2027-01-02T09:14:19+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "61db28e418088907410fd3a739936c816938d2e39720f9a1bbac300be8dd75c2",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217998/توصیه-مرکز-ملی-فضای-مجازی-درباره-مواجهه-با-اخبار",
+      "source_published_at": "2027-01-02T09:13:50+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "2eb5e27a822c8985b4d3bef8c938a190acfa98e0c73a17fad71d79c877b728c0",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217995/راهکارهای-کاهش-ترس-و-نگرانی-در-شرایط-جنگی",
+      "source_published_at": "2027-01-02T09:08:05+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "896889b5469b40f0d4376cd86d928f3071adca3a93fe5bb7c3e84aba4b56639e",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217993/تازه-ترین-تصاویر-از-حضور-مردم-در-میدان-انقلاب",
+      "source_published_at": "2027-01-02T09:07:37+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "efcea265df2d033c92aa337c78c40ff071da53e45a27438e2da5a33cf027cdf6",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217994/کامران-دانشجو-وزیر-اسبق-علوم-به-همراه-خانواده-اش-به-شهادت-رسید",
+      "source_published_at": "2027-01-02T09:06:32+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "مطالبات و مسائل اجتماعی"
+    },
+    {
+      "id": "ddf4d1c6debd7520e4018d617533c6624781f5294d4af4b1bc4b0b924c1b4e77",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217989/آیا-کنگره-جدید-می-تواند-جنگ-با-ایران-را-متوقف-کند-تاریخ-چه-می-گوید",
+      "source_published_at": "2027-01-02T09:00:37+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "e21774104e95c30c76073987a8751525016a66ada9037e403e38e80a06685ce8",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217992/قالیباف-شهادت-سعید-جلیلی-را-تسلیت-گفت",
+      "source_published_at": "2027-01-02T08:58:32+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "0cc93fd5881dbe7ab3e578c9a262a655d8be0b9c131ec55fa404504874071897",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217987/گزارش-تحلیلی-الجزیره-چه-چیزی-این-جنگ-را-با-جنگ-های-پیشین-متفاوت-می-کند",
+      "source_published_at": "2027-01-02T08:56:06+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "f9ef37bb39f2bce4c3318b62ba2d55fd02b955ca7fdd5f0b43425afbcbf1eb4e",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217990/کلیپ-جدید-رسانه-رهبر-انقلاب-در-پی-حملات-آمریکا-و-اسرائیل-علیه-ایران",
+      "source_published_at": "2027-01-02T08:56:02+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "bc2fb0842465c7fb642aeb11703f4b7b217d264bb40c8eb52a8c30d8bdd8da8b",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217991/مرزهای-زمینی-عراق-و-ایران-باز-است-بازگشت-زائران-هوایی-از-راه-زمینی",
+      "source_published_at": "2027-01-02T08:53:30+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "b7b1125cef3dfb183a4bdab45722b0f62fa9bc6bea0d8e4cb338bfaf1b869a1f",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217986/برخاستن-دود-از-محوطه-سفارت-آمریکا-در-پایتخت-عراق",
+      "source_published_at": "2027-01-02T08:47:57+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "9ccd33781791d2af699a083e9ef77cff5193dc4078fca1789c9bc6b7127695dc",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217988/این-شماره-های-اضطراری-را-همین-حالا-ذخیره-کنید",
+      "source_published_at": "2027-01-02T08:46:04+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "d6296e4560d0b1b29f9fd28ad24f37d7f95e0fe1e11c8a74de0a957be0f3bc30",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217985/تمامی-مراکز-تعویض-پلاک-کشور-فعال-هستند",
+      "source_published_at": "2027-01-02T08:40:11+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "b859dd8dad975d11a046d4a24bb093052b605dcda36e61d85e39231e59e25f5b",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217984/اطلاعیه-جدید-سازمان-هواپیمایی-در-خصوص-وضعیت-پروازهای-مسافری",
+      "source_published_at": "2027-01-02T08:36:09+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "615f8373573b53ea117dede49d2d83e8151cbc9d342c2355721e243cc391347d",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217793/فراتر-از-یک-میان-وعده-استراتژی-تغذیه-برای-مدیریت-مغز-در-روزهای-امتحان",
+      "source_published_at": "2027-01-02T08:35:21+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "bac96f7c299dc26e69b1dc3effbeaae771e89de26ab1ec128d3ecbc009e4a25e",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217980/ویدیویی-از-حضور-شهید-سعید-جلیلی-در-تجمعات",
+      "source_published_at": "2027-01-02T08:33:21+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "گزارش‌های مدنی و حقوق شهروندی"
+    },
+    {
+      "id": "028a0eb35962d2bdb54f0f418f5166e5ca04fdb2cbc4ad1d17e0d477277a29e4",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217983/توضیحات-یک-متخصص-زلزله-شناسی-درباره-امن-ترین-نقاط-در-زمان-حمله-هوایی",
+      "source_published_at": "2027-01-02T08:30:07+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "58a9673f15d77b9c9cb63e84610dd623d54de6308878e57a031c15437fec642d",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217982/چند-توصیه-درباره-مواجهه-با-اخبار-در-شرایط-بحرانی",
+      "source_published_at": "2027-01-02T08:27:54+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "24d869c28e36fdd968b501ab7395a5b281edcc86303cf5d03e42354f1b669503",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217977/جزیره-فارسی-کجاست-و-چرا-آمریکا-مدعی-حمله-به-آن-با-مادر-همه-بمب-ها-شده-است",
+      "source_published_at": "2027-01-02T08:15:16+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "93e225f77906d9d6e390c5dc0fd524c303dec5dbd125f71035f11857bb7a6d51",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217972/وسایل-ضروری-در-زمان-جنگ",
+      "source_published_at": "2027-01-02T08:11:55+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "04fa5fac4e0b87648ba602df624b2183389ba65ed43a864509a11a28bd1ea398",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217975/حمله-به-ساختمان-مسکونی-در-جنوب-شرق-تهران-8-شهید-13-مجروح-عکس",
+      "source_published_at": "2027-01-02T08:11:19+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "f1c610d000e1d2e7b9b334f54b75e01b1d420b80182f7f5482d7326cd88b49a4",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217973/چگونه-از-خود-در-برابر-حملات-هوایی-محافظت-کنیم",
+      "source_published_at": "2027-01-02T08:05:35+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "950a66f149cab03778aec534c61da84a7671b3bbb0627f722260fb8cab8d31a6",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217970/نجات-30-نفر-از-زیر-آوار-توسط-آتش-نشانان-تهران",
+      "source_published_at": "2027-01-02T07:58:44+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "cb23d5f60c259a12231e8634f9db31e3f7413ed57a4f36ecf1d9e2f069ac5f9a",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217966/سالادی-خوشمزه-و-سالم-برای-کمک-به-کاهش-چربی-بدن-و-عضله-سازی",
+      "source_published_at": "2027-01-02T07:57:17+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "3241aad63426d20fbd90c9674e00aaf3cc0aa40cb54e6b93392d78a7cff21961",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217968/اقدامات-پیش-روی-دمکرات-های-تازه-به-اکثریت-رسیده-در-کنگره-قانون-الزام-آور-برای-پایان-جنگ-و-طرح-استیضاح-ترامپ",
+      "source_published_at": "2027-01-02T07:50:36+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "d3b5a4c1544e2d3570fc9e2baae9ea608282cf27c96d0425b38dd246071e85b9",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217964/لغو-حرکت-قطارها-به-مشهد-جزئیات",
+      "source_published_at": "2027-01-02T07:45:00+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "d0a3f5413e7c27cb4e214f55c0c5edc3cba2226415d8d53aab9fa3d6ff59e453",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217962/ایران-به-کدام-اهداف-استراتژیک-حمله-کرد",
+      "source_published_at": "2027-01-02T07:43:27+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "71cd3566d825048ec6252d84b4687ca2415faac168d5a2b4b9d2c03f47bb8752",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217958/توصیه-های-مهم-برای-حفظ-سلامت-خانواده-در-روز-های-جنگ",
+      "source_published_at": "2027-01-02T07:42:42+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "56b70334cecd6f6b86286ed692357c83640bf63b763e2c271751c2fc66d897a5",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217965/آمریکا-فقط-10-عدد-از-این-بمب-را-دارد-و-دیشب-یکی-را-به-ایران-زد",
+      "source_published_at": "2027-01-02T07:41:46+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "90f925f5f9d496dbb2faf63cf9cd096307d210ab3d30250d712176593760fcb6",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217960/9-راهکار-ساده-برای-مهار-ترس-و-نگرانی-در-شرایط-جنگی",
+      "source_published_at": "2027-01-02T07:40:04+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "8c70bf2740a844b6e50867cd6fac9e657a2c742dc366ad11226747adc4865cdc",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217959/تمام-اماکن-ورزشی-تهران-در-اختیار-مدیریت-بحران-قرار-گرفت",
+      "source_published_at": "2027-01-02T07:36:10+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "57f8eb2b3dc7c17ce48499aceb6d201db7be0e79b435233515f9c4d3c768caaf",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217957/بیانیه-وزارت-اطلاعات-با-هرگونه-تحرک-عوامل-وطن-فروش-با-قاطعیت-تمام-برخورد-می-شود",
+      "source_published_at": "2027-01-02T07:34:25+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "واکنش‌ها و مواضع رسمی"
+    },
+    {
+      "id": "f240038049acfbf1ce39a520ee1bb60619c21dbfbe95ab692f652c2801d1b2d4",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217956/راهنمای-زندگی-در-خاموشی-چگونه-خود-را-برای-قطع-برق-آماده-کنیم",
+      "source_published_at": "2027-01-02T07:33:01+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "40a5af67d0e1018e300f000a49d8bde2058fdfa290e889b76c576062b6c55430",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217950/هم-صدایی-مردم-ایلام-در-اعلام-حمایت-از-آرمان-های-انقلاب",
+      "source_published_at": "2027-01-02T07:28:06+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "e84114bc007468ad12663fe652f4767af6d94778abafa64c09778d50de01cc76",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217953/مرکز-مدیریت-راهبردی-افتا-وضعیت-قرمز-سایبری-اعلام-کرد",
+      "source_published_at": "2027-01-02T07:23:43+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "63293a48a350409ddefe5d2cc1f1f2b54106fc4daf81bae1a72d95e69d4ca08e",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217948/درباره-مادر-همه-بمب-ها-ویژگی-های-بمب-غیرهسته-ای-gbu-43-b",
+      "source_published_at": "2027-01-02T07:18:51+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "53b31624ce25a14ba7214be7547884d9442f7e52301fbd6b8a0108abe7c400d2",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217945/روایت-کارگران-مجروح-آلومینای-جاجرم-از-لحظه-وقوع-انفجار",
+      "source_published_at": "2027-01-02T07:13:11+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "مطالبات و مسائل اجتماعی"
+    },
+    {
+      "id": "4eb18a15c3bd21d58071c8a5a08a986bbb79d4d17ede656b197c7df2a9baa69b",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217946/آیساک-آسیموف-نویسنده-سه-قانون-زرین-برای-ماشین",
+      "source_published_at": "2027-01-02T07:10:40+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "91f0b9c9c57d9a2cf8ae075f6e28e1ad250a9ee44d6bf9fd5ef7c54d5a19f236",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217940/تخریب-پل-دریاچه-ارومیه-در-حملات-اخیر",
+      "source_published_at": "2027-01-02T07:00:02+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "4f3adf2a8493c1f6ee4df431741846951e27c1481dacf93c8de679a424c00a5a",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217943/اطلاعیه-مهم-سازمان-هواپیمایی-کشوری",
+      "source_published_at": "2027-01-02T06:59:33+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "582a35dce7fb2dfd7f6ff213d22b511193c71859974e67732b4e99eae9ca2b43",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217942/فعالیت-24-ساعته-خط-تلفن-1480-برای-ارائه-مشاوره-به-شهروندان-در-جنگ",
+      "source_published_at": "2027-01-02T06:58:51+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "a16bca9a57112b26fa651c84c34188e1cdb33fe642eb2d894ed3f7416dcd9a88",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217938/سخنگوی-قرارگاه-خاتم-الانبیا-دشمنان-مسیر-سقوط-خود-را-آغاز-کردند",
+      "source_published_at": "2027-01-02T06:51:49+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "واکنش‌ها و مواضع رسمی"
+    },
+    {
+      "id": "6f8676b4721f5157d9f2e064848611cceb3d48bcca291566d315010fd8bfed11",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217936/فاصله-ایمن-از-یک-انفجار-مهیب-چقدر-است-خطر-پنهان-خودروها-در-زمان-انفجار-ایمن-ترین-نقاط-در-خانه-کجاست",
+      "source_published_at": "2027-01-02T06:48:22+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "3286dc66b099e8b0800071b2793ec3d7fed2d7a5580a3db4b04128807a6e2d72",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217937/پزشکیان-سربازان-رشید-ملت-ایران-دشمن-را-از-این-تجاوز-وحشیانه-پشیمان-می-کنند",
+      "source_published_at": "2027-01-02T06:47:32+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "8e67f897028f9c2707a61f63bf0918a1be990c2c364fb2fcdb949e33b1e16c70",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217935/یزد-و-دزفول-هدف-حملات-موشکی-قرار-گرفتند",
+      "source_published_at": "2027-01-02T06:45:35+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "cf92da50c9cf82325440520341a87d7ffc94013befd15cb3acdf5b523d3510d5",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217933/انفجار-مهیب-در-تل-آویو-هنگام-پخش-زنده-گزارشگر-فاکس-نیوز",
+      "source_published_at": "2027-01-02T06:43:50+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "7b627ca367876ac8c6139aff40606c7ae833029a610473b12e6b8c9c007c4338",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217932/کیف-نجات-خانواده-در-روزهای-جنگ-چه-چیزهایی-باید-دم-دست-باشد",
+      "source_published_at": "2027-01-02T06:38:05+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "30cef1b85384e89449dbca52543085601b67579db268847cbc26736ba4795a8d",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217931/انتخابات-نماینده-مدیران-مسئول-در-هیئت-نظارت-بر-مطبوعات-به-تعویق-افتاد",
+      "source_published_at": "2027-01-02T06:33:40+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "493c36e2174d95f42f706ea9a7b4b6cf91bf57a5f142388779d9f4aa4c4aba44",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217930/سی-ان-بی-سی-جنگ-ایران-در-2027-هم-پایان-نخواهد-یافت",
+      "source_published_at": "2027-01-02T06:33:19+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "10e6e03a18c18e44f28fa2899ee555566afd668d74d976f43748d9c37f556b78",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217928/محسن-رضایی-چنان-ضربه-ای-به-دشمن-می-زنیم-که-در-تاریخ-بی-نظیر-باشد",
+      "source_published_at": "2027-01-02T06:31:37+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "14c81c107073fd012f321052676dfaf0ac629f6ffae06693ec1349e9d3bbade7",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217929/مدارس-تهران-تا-اطلاع-ثانوی-غیر-حضوری-است-زمان-جدید-امتحانات-اعلام-می-شود",
+      "source_published_at": "2027-01-02T06:27:31+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "b3b8eb71295f8e25b9a8beb79551d5279a3fb0a3b568f634fc21358b73e93a66",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217927/خدمات-بدون-وقفه-مترو-به-مسافران-توقف-سرویس-دهی-تنها-در-4-ایستگاه-متروی-فرودگاه-مهرآباد",
+      "source_published_at": "2027-01-02T06:22:12+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "9081f4b5aa579c312ce0678888452d14a6ac4d0b1bd6fd416ed01429327cec31",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217926/سرلشگر-رضایی-بانک-اهداف-دشمن-به-روز-شده-است-مهمترین-مساله-حفظ-وحدت-است",
+      "source_published_at": "2027-01-02T06:22:08+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "56e9a67786e25c0e871369ff6c6fbee1a88b11be48ab83ad7f5cb4fa5308294c",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217925/شهادت-و-زخمی-شدن-20-رزمنده-الحشد-الشعبی-در-حملات-به-عراق",
+      "source_published_at": "2027-01-02T06:13:41+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "7164be19aeaed0f899cdc716bc6c2d7a13a55cc0e4128c74f28c9795b995fc28",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217921/میدان-طالقانی-قائم-شهر-شاهد-تجمع-و-رجزخوانی-مردم-شد",
+      "source_published_at": "2027-01-02T06:13:38+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "گزارش‌های مدنی و حقوق شهروندی"
+    },
+    {
+      "id": "ff530771e032eaafbcc8ed7cfee34bdc636d44bb771ff67b3fab10be92f7a36b",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217924/بخش-های-جراحی-مراکز-درمانی-فعال-است-با-تجهیزات-کامل-خدمت-رسانی-ادامه-دارد",
+      "source_published_at": "2027-01-02T06:10:56+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "d28661b69b7d65d003907bf0a572ad886bbef1dbbdc577ef6d077ad91c402194",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217923/ورود-سامانه-بارشی-از-دوشنبه-به-کشور",
+      "source_published_at": "2027-01-02T06:01:43+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "519d338d0972081d28d32451e9ce688896e511992e6260b2587715045c45b318",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217919/حمله-پهپادی-ارتش-ایران-به-پایگاه-المنهاد-امارات-در-مرحله-دوم-عملیات-فجر",
+      "source_published_at": "2027-01-02T06:00:06+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "b24e7c533270678fff06b4074c00aa9d7f310f78dd9c0c092276ae0afd0818d5",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217922/اعلام-نحوه-فعالیت-دستگاه-های-اجرایی-استان-چهارمحال-و-بختیاری",
+      "source_published_at": "2027-01-02T05:54:09+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "41fa336e1f6bebacb5e2ad7595a9651b7b72bd10cd30cff047bad957e198bb2d",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217920/مصاحبه-دکتری-تخصصی-وزارت-بهداشت-در-دو-روز-آینده-برگزار-نخواهد-شد",
+      "source_published_at": "2027-01-02T05:49:37+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "واکنش‌ها و مواضع رسمی"
+    },
+    {
+      "id": "255645ef77cdf7c6ab766994517e6e525e46d1f27829fca205b2f460e8d1a5fb",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217914/فیلم-اصابت-نخستین-موشک-ایران-به-غوش-دان-در-مرکز-اسرائیل",
+      "source_published_at": "2027-01-02T05:43:10+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "5a5f32c25ba4a64fb1c19c985b0026184791e45c328c2ca8765216c641dbdc45",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217918/عراقچی-قرار-بود-فردا-نشست-پنج-کشور-منطقه-در-تهران-برگزار-شود-حملات-نشانه-استیصال-دشمن-است",
+      "source_published_at": "2027-01-02T05:42:53+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "1938c4a459a7cffebe9214b94e866a49b95684c1374ee5c03524c417627da32e",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217916/بانک-های-تهران-به-صورت-کشیک-فعال-هستند",
+      "source_published_at": "2027-01-02T05:42:32+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "8e3e2211dd20036fee5b011d622009815ba03ee1d904c91b26169c1cfc175a15",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217917/6-اقدام-ضروری-هنگام-گرفتار-شدن-در-برف-و-کولاک-اینفوگرافیک",
+      "source_published_at": "2027-01-02T05:42:30+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "f4667322e3cab104e4b2e8c1d31ba25413d37cd8469484f99e0de84af0e9b7cf",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217915/چشم-انداز-مبهم-جنگ-در-خاورمیانه-در-آستانه-یک-سالگی-سی-ان-بی-سی-جنگ-ایران-در-2027-هم-پایان-نخواهد-یافت",
+      "source_published_at": "2027-01-02T05:34:45+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "b843943e0dd12c669ae9a4bf3f6bd60e7de58d0a63b5feb0596442c93067db4f",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217913/چرا-نباید-در-شرایط-اورژانسی-به-مشاوره-پزشکی-هوش-مصنوعی-اعتماد-کرد",
+      "source_published_at": "2027-01-02T05:30:48+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "cf879b2beddc8eac59fdd1318e448cb7c8da37565f0b025c311462716f8de389",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217910/حضور-مستمر-مردم-تهران-در-خیابان-ها-ساعت-5-صبح-زیر-بارش-برف",
+      "source_published_at": "2027-01-02T05:28:47+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "e0a303e1f5ef49470590565f059cfd9f2ea3355f54399ae9841b6dbbafa43ee4",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217912/نقشه-پراکندگی-انفجار-و-حملات-بامداد-شنبه-در-27-استان",
+      "source_published_at": "2027-01-02T05:25:30+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "d5cd8291f1fc04c8ff708efdbaf5ac08e17f74a5cdeaa7527d4a229ef509c539",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217911/جزئیات-فعالیت-ادارات-و-مدارس-در-استان-های-مختلف-کشور",
+      "source_published_at": "2027-01-02T05:23:14+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "fccd810e485ca03ef37b0245e0541349effeeb6f336f0f9cce048bba492d6313",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217909/حضور-کادر-درمان-در-کنار-مردم-کمبودی-در-ارائه-خدمات-به-مجروحان-نداریم",
+      "source_published_at": "2027-01-02T05:16:31+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "fff90066fdb925098baa42221a385c9b793cbf45ca2fe1755de11ec69f8fe1fa",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217908/تصاویری-از-موشک-های-ایرانی-در-مسیر-سرزمین-های-اشغالی",
+      "source_published_at": "2027-01-02T05:13:25+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "680db2e06bce80c00b3ddc267b6547f2583a2c9a8a488cab90931a30c27e3a0a",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217907/چگونگی-فعالیت-مترو-اتوبوسرانی-و-میادین-تره-بار-اسکان-شهروندان-آسیب-دیده-در-هتل-ها",
+      "source_published_at": "2027-01-02T05:10:28+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "1ca98db171a0748b09f583782d73e7ebf5fc6d79d90eecd102d06b2521d58090",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217906/ویدیوی-سنتکام-از-لحظه-شروع-حمله-به-ایران",
+      "source_published_at": "2027-01-02T04:55:42+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "b70db69eca4f1da84031979280aa3b7adc12905dc9250217ed61acad6b45b117",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217904/ثبت-یک-لحظه-استثنایی-ورود-شهاب-سنگ-به-داخل-آتشفشان-در-حال-فوران",
+      "source_published_at": "2027-01-02T04:47:47+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "8afb3b80e4aff2958937a4b7ba2e2cdfbaafb98e99e25da111a469d328ead24c",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217905/شرکت-پالایش-و-پخش-فرآورده-های-نفتی-سوخت-رسانی-پایدار-است-از-مراجعه-غیرضروری-به-جایگاه-ها-پرهیز-کنید",
+      "source_published_at": "2027-01-02T04:47:18+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "cb999b4152290be364aee537e07e0888dcc5bac927c2d2ddfd489571fa959852",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217902/سهیل-کریمی-فیلمساز-در-حوادث-دی-ماه-از-علوم-غریبه-استفاده-کردند",
+      "source_published_at": "2027-01-02T04:44:02+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "19212b380480401aaf84d90b0457a5d5fb99e86bd94e872cc14f48792fffa168",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217903/شلیک-5-موج-موشکی-به-اسرائیل-شینده-شدن-صدای-انفجار-در-حیفا-و-تل-آویو",
+      "source_published_at": "2027-01-02T04:43:06+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "fad76b054581f2cfae67d977285f285e2f9388ca8fd9c1c1b1247159b90fc581",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217822/نازنین-کیوانی-بازیگر-سرجوخه-در-کنار-بهنام-تشکر-و-پاشا-رستمی-عکس",
+      "source_published_at": "2027-01-02T04:41:02+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "64d5420260baf0e55025cac562bde19d75cfdf1e23c8741795cd5ef460b43ed6",
+      "source": "عصر ایران",
+      "source_url": "https://www.asriran.com/fa/news/1217901/تصاویری-از-موج-دوم-عملیات-فتح-المبین",
+      "source_published_at": "2027-01-02T04:38:03+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "24448d599a1ee90306a2ef507e4004bd83527d9e2b5708b9ff2ff4374eb9c89c",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321818",
+      "source_published_at": "2027-01-02T10:54:58+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "واکنش‌ها و مواضع رسمی"
+    },
+    {
+      "id": "2d8098f128f0a17df443a41510192dcf66ff81e21fda80acbc7d05d5c3071a29",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321822",
+      "source_published_at": "2027-01-02T10:46:04+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "2341d91baefe785114fd460cea9a77a9da904bedd1403415e76888deb1c5fbd0",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321801",
+      "source_published_at": "2027-01-02T10:45:00+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "d160d6367184a9129e91cf82f008d1ce00e42e92d81fe75ec924dd6e0ae95663",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321733",
+      "source_published_at": "2027-01-02T10:42:20+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "d37c349c1adde9aade39e231db80e5172d63521232a334b6213e055443aa3b3e",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321825",
+      "source_published_at": "2027-01-02T10:40:09+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "dd498896963c4dcc1b53198b3a0168d816c2ec250c49fe70fe533ed117330caa",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321823",
+      "source_published_at": "2027-01-02T10:36:54+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "a93b1aad5a6244f043c48320addbb95faf87c3c23cc3259a1054b1da4342f0cc",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321568",
+      "source_published_at": "2027-01-02T10:32:53+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "77f8c5ebbe51cc19ff0355e5b01b11b396033d4ee8bd882120df514ac463f129",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321785",
+      "source_published_at": "2027-01-02T10:30:35+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "49e8c291b3148092491f27f7c99fe629ddb3f93aca9e5193b8fff81e7977e3d4",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321778",
+      "source_published_at": "2027-01-02T10:28:59+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "ad331d28917205046b56708eaff4820757beb6528f9687f95228cd1ea50cc0a6",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321814",
+      "source_published_at": "2027-01-02T10:22:36+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "aa661caaf8d4c5b29a358c7b9881a619f2d81f3ce2b0e30b65286a7b212090ef",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321784",
+      "source_published_at": "2027-01-02T10:15:27+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "aaaa484b960047c9fa98d42c849bbd4d5d8b28319b68e736ffa46219510e5fc9",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321800",
+      "source_published_at": "2027-01-02T10:02:13+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "ab350ad36ef751fac7261300d05d691df58c627d9384d1138c9470520ed80f43",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321783",
+      "source_published_at": "2027-01-02T10:00:44+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "425988cbd2924cf339476ccedef17aae7f4e865629d03d2c6de3bb70a5119492",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321770",
+      "source_published_at": "2027-01-02T10:00:01+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "769ffcb7f54211f8d6c02bbec2baaad1ffe55e714e7f0a61659510d6450b3cd0",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321803",
+      "source_published_at": "2027-01-02T10:07:37+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "09796dd003dda8ee7817c02835f7eabb24c29eefa3273adfe8f58358a9002f43",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321799",
+      "source_published_at": "2027-01-02T09:52:00+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "996ae9e2d791157b949bf2a2d513b6e9240c6331a1c9cc8134ce4b10eb3320b0",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321802",
+      "source_published_at": "2027-01-02T09:49:26+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "a9683c7d61a0a3d7c6d2f1b61747f00a205fd57612afbbcee08e299a7c945931",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321790",
+      "source_published_at": "2027-01-02T09:47:57+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "c906ed807ecb0368016102168b44d377c2363fad5dcafe9913ecc4c100a0f317",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321769",
+      "source_published_at": "2027-01-02T09:45:33+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "86f5f67c19fabbb0e6862eab7fbba674578528bc623a140af99ec9bb3a6ac0b5",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321792",
+      "source_published_at": "2027-01-02T09:43:31+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "مطالبات و مسائل اجتماعی"
+    },
+    {
+      "id": "d4d3c676d4dad340d1ca3046089c253b33e77b0e31a4c0cadd69a8397fa855ed",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321570",
+      "source_published_at": "2027-01-02T09:32:34+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "839a012be904eaaa5e5064639020ded5ac8b9541d0c8f30a5c0b4d242dc19904",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321763",
+      "source_published_at": "2027-01-02T09:30:11+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "1e11984d908b676dadf5d0c046f318d6da1e91fd282fdb236e26428da1c47c6c",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321791",
+      "source_published_at": "2027-01-02T09:26:11+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "d360dd71ade515db34674e05231e1cf1b2882cb4f653eb0b0af0917d9089623c",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321718",
+      "source_published_at": "2027-01-02T09:15:07+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "af24ffcd37b25090465d088d8d0c8e58e7d92b6c6a6f9b33a2abb40b60e07ae3",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321788",
+      "source_published_at": "2027-01-02T09:08:28+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "واکنش‌ها و مواضع رسمی"
+    },
+    {
+      "id": "787067c7449b27603b80f3a9b8756c7aea73377d6cf5792b8145503d580634c8",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321736",
+      "source_published_at": "2027-01-02T09:03:32+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "1119b379de37591e57dbee5ef5c559c6ff8f1a8302b66e5cf46bd876c268eb57",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321776",
+      "source_published_at": "2027-01-02T09:02:42+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "01fb125015654d5d041040a5a36cd30727d858ec9da5140d765374ed70c7a44a",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321789",
+      "source_published_at": "2027-01-02T09:01:09+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "واکنش‌ها و مواضع رسمی"
+    },
+    {
+      "id": "1f36179743f2b5e106543ea05cf3dbde5824f6c526c7db4804ba71f95590ed25",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321703",
+      "source_published_at": "2027-01-02T09:00:48+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "7431c01c48367fcfb9be7908388eba7be1ede6b46d996d53aa0265053a921452",
+      "source": "خبرآنلاین",
+      "source_url": "https://www.khabaronline.ir/tiny/news-2321787",
+      "source_published_at": "2027-01-02T08:55:33+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "606f8ed2309cfb09084f1a410dca54e24524a26287710076f32eef56007b6444",
+      "source": "BBC فارسی",
+      "source_url": "https://www.bbc.com/persian/articles/c9rkk2r74jgno?at_medium=RSS&at_campaign=rss",
+      "source_published_at": "2027-01-02T06:28:38+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "7d53ef25d2f31a98533fc3cde9bd33dbc18c8df9a42b81b6df4ebd0f968d3501",
+      "source": "دویچه‌وله فارسی",
+      "source_url": "https://www.dw.com/fa-ir/بن‌بست-دادخواهی؛-قربانیان-دی‌ماه-خونین-در-جست‌وجوی-عدالت/a-80334807?maca=per-standard_feed-per-9993-xml",
+      "source_published_at": "2027-01-02T10:32:00+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "994604ecc31e6f6ff686630d395ace239135f0cef90a28907fdc2fc3de930734",
+      "source": "دویچه‌وله فارسی",
+      "source_url": "https://www.dw.com/fa-ir/از-سرگیری-حملات-علیه-ایران،-از-بن‌بست-دیپلماسی-تا-قمار-جنگ/a-80334829?maca=per-standard_feed-per-9993-xml",
+      "source_published_at": "2027-01-02T09:58:00+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "f6be6a26ff0b9dce5ce17b8ba03cb41e95c9c76791cdcf9c97067b9b1985e096",
+      "source": "دویچه‌وله فارسی",
+      "source_url": "https://www.dw.com/fa-ir/ارتش-اسرائیل-هدف-قرار-دادن-مجتبی-خامنه‌ای-در-مشهد-را-تایید-کرد/live-80334803?maca=per-standard_feed-per-9993-xml",
+      "source_published_at": "2027-01-02T09:23:00+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
+    {
+      "id": "e24db85ad279830763aff0a0874ff75457a956009ffb122299f65bbedd283834",
+      "source": "دویچه‌وله فارسی",
+      "source_url": "https://www.dw.com/fa-ir/حملات-پهپادی-به-سفارتخانه‌های-آمریکا-در-ریاض-و-بغداد/live-80333188?maca=per-standard_feed-per-9993-xml",
+      "source_published_at": "2027-01-02T08:32:00+00:00",
+      "first_seen_at": "2027-01-02T10:53:48+00:00",
+      "topic": "سایر موضوعات"
+    },
     {
       "id": "283e4c414cfb3ea5dacab6d42ae756427b21ce42daa09622b2e330336c98065c",
       "source": "ایرنا",
@@ -14945,16 +16026,20 @@
   ],
   "errors": [
     {
+      "source": "ایرنا",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "source": "ایسنا",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
       "source": "خبرگزاری مهر",
       "error": "<urlopen error timed out>"
     },
     {
-      "source": "عصر ایران",
-      "error": "<urlopen error timed out>"
-    },
-    {
-      "source": "خبرآنلاین",
-      "error": "<urlopen error timed out>"
+      "source": "تابناک",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     }
   ]
 }
